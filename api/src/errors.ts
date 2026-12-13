@@ -21,6 +21,8 @@ export const handleError: ErrorRequestHandler = (error, _req, res, next) => {
     return;
   }
   const status = error instanceof HttpError ? error.status : 500;
+  // Keep the real cause in the server logs; the client only sees a short message.
+  if (status >= 500) console.error(error);
   res
     .status(status)
     .json({
