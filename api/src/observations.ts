@@ -1,19 +1,9 @@
 import { Router } from "express";
-import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "./database.types.ts";
 import { HttpError } from "./errors.ts";
 
-type Insert = Database["public"]["Tables"]["observations"]["Insert"];
+type Insert = Database["public"]["Tables"]["notebook_entries"]["Insert"];
 type Edit = Pick<Insert, "note">;
-let client: SupabaseClient<Database>;
-function db() {
-  const { SUPABASE_URL: url, SUPABASE_SERVICE_ROLE_KEY: key } = process.env;
-  if (!url || !key) throw new Error("Database not configured");
-  client ??= createClient<Database>(url, key, {
-    auth: { persistSession: false, autoRefreshToken: false },
-  });
-  return client.from("observations");
-}
 function bad(message: string): never {
   throw new HttpError(400, message);
 }
@@ -40,7 +30,7 @@ function pdb(value: unknown) {
   if (!/^[1-9][A-Z0-9]{3}$/.test(code)) bad("Use a PDB code such as 1EHZ.");
   return code;
 }
-function createBody(body: unknown): Insert {
+function createBody(body: unknown, userId: string): Insert {
   const b = object(body, [
     "pdb_code",
     "chain_id",
@@ -57,6 +47,7 @@ function createBody(body: unknown): Insert {
   if (typeof b.highlighted !== "boolean")
     bad("highlighted must be true or false.");
   return {
+    user_id: userId,
     pdb_code: pdb(b.pdb_code),
     chain_id: text(b.chain_id, "chain_id", 32),
     rotation: b.rotation,
@@ -78,8 +69,10 @@ observations.param("id", (_req, _res, next, id: string) => {
 });
 observations.get("/", async (req, res) => {
   const filter = req.query.pdb === undefined ? null : pdb(req.query.pdb);
-  let query = db()
+  let query = res.locals.db
+    .from("notebook_entries")
     .select("*")
+    .eq("user_id", res.locals.userId)
     .order("created_at", { ascending: false })
     .order("id", { ascending: false });
   if (filter) query = query.eq("pdb_code", filter);
@@ -88,15 +81,21 @@ observations.get("/", async (req, res) => {
   res.json(data);
 });
 observations.get("/:id", async (req, res) => {
-  const { data, error } = await db()
+  const { data, error } = await res.locals.db
+    .from("notebook_entries")
     .select("*")
     .eq("id", req.params.id)
+    .eq("user_id", res.locals.userId)
     .maybeSingle();
   res.json(found(data, error));
 });
 observations.post("/", async (req, res) => {
-  const record = createBody(req.body);
-  const { data, error } = await db().insert(record).select("*").single();
+  const record = createBody(req.body, res.locals.userId);
+  const { data, error } = await res.locals.db
+    .from("notebook_entries")
+    .insert(record)
+    .select("*")
+    .single();
   if (error) throw error;
   res
     .location("/api/observations/" + data.id)
@@ -106,17 +105,21 @@ observations.post("/", async (req, res) => {
 observations.patch("/:id", async (req, res) => {
   const body = object(req.body, ["note"]);
   const edit: Edit = { note: text(body.note, "note", 240) };
-  const { data, error } = await db()
+  const { data, error } = await res.locals.db
+    .from("notebook_entries")
     .update(edit)
     .eq("id", req.params.id)
+    .eq("user_id", res.locals.userId)
     .select("*")
     .maybeSingle();
   res.json(found(data, error));
 });
 observations.delete("/:id", async (req, res) => {
-  const { data, error } = await db()
+  const { data, error } = await res.locals.db
+    .from("notebook_entries")
     .delete()
     .eq("id", req.params.id)
+    .eq("user_id", res.locals.userId)
     .select("id")
     .maybeSingle();
   res.json(found(data, error));

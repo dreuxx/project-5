@@ -9,8 +9,9 @@ export type Json =
 export type Database = {
   public: {
     Tables: {
-      observations: {
+      notebook_entries: {
         Row: {
+          user_id: string
           chain_id: string
           created_at: string
           highlighted: boolean
@@ -21,6 +22,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          user_id: string
           chain_id: string
           created_at?: string
           highlighted: boolean
@@ -30,6 +32,7 @@ export type Database = {
           rotation: number
         }
         Update: {
+          user_id?: string
           chain_id?: string
           created_at?: string
           highlighted?: boolean
