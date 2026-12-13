@@ -118,7 +118,7 @@ export default function StructureLibrary({
         !lookup.error && (
           <p className="archive-count" role="status">
             {lookup.data.entry.id} is loaded.{" "}
-            <a href="#explorar">Open the 3D viewer ↑</a>
+            <a href="#explorar">Open the 3D viewer</a>
           </p>
         )}
       <details className="error-demo">

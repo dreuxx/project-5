@@ -20,7 +20,7 @@ export default function Hero() {
           save the exact view in your private notebook.
         </p>
         <a className="button" href="#explorar">
-          Explore the molecule <span aria-hidden="true">↗</span>
+          Explore the molecule
         </a>
         <p className="hero-note">
           <a href="#notebook">Open my notebook</a>
@@ -46,7 +46,7 @@ export default function Hero() {
         <figcaption>
           <span>Phenylalanine tRNA · Yeast</span>
           <a href="https://www.rcsb.org/structure/1EHZ">
-            View the record <span aria-hidden="true">↗</span>
+            View the record
           </a>
         </figcaption>
       </figure>

@@ -52,7 +52,7 @@ export default function ModelNotes({
         className="text-link"
         href={`https://files.rcsb.org/download/${model.entry.id}.cif`}
       >
-        Download these coordinates ↓
+        Download these coordinates
       </a>
     </div>
   );

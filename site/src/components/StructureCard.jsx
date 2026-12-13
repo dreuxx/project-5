@@ -22,7 +22,7 @@ export default function StructureCard({ structure, selected, onSelect }) {
         </div>
       </dl>
       <a href={`https://www.rcsb.org/structure/${structure.id}`}>
-        Open {structure.id} at RCSB <span aria-hidden="true">↗</span>
+        Open {structure.id} at RCSB
       </a>
       <button
         type="button"
@@ -34,7 +34,7 @@ export default function StructureCard({ structure, selected, onSelect }) {
       {selected && (
         <p className="selected-record" role="status">
           Linked record: {structure.id}.{" "}
-          <a href="#explorar">Open the 3D viewer ↑</a>
+          <a href="#explorar">Open the 3D viewer</a>
         </p>
       )}
     </article>

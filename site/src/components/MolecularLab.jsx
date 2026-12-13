@@ -140,7 +140,7 @@ export default function MolecularLab({
               ? `Linked archive record: ${selectedStructure.id} — ${model?.entry.title ?? selectedStructure.title}`
               : "Choose an archive record below to link it to your next observation."}
           </p>
-          <a href="#biblioteca">Choose an archive record ↓</a>
+          <a href="#biblioteca">Choose an archive record</a>
           {selectedStructure && (
             <button type="button" onClick={() => onSelectStructure(null)}>
               Return to 1EHZ

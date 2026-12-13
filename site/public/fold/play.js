@@ -192,6 +192,7 @@ function control(key, id, press) {
 }
 addEventListener("keydown", (e) => {
   if (e.code === "Escape" && !e.repeat) {
+    e.preventDefault();
     if (mode === "pause") resume();
     else if (mode === "play") modal(false);
     else exitGame();
@@ -246,6 +247,7 @@ function update(dt) {
   if (!arrived) {
     const dir = Number(keys.r) - Number(keys.l);
     if (dir) p.dir = dir;
+    // A short grace period after leaving a roof.
     coyote = p.land >= 0 ? 0.115 : coyote - dt;
     if (buffer > 0 && coyote > 0) {
       p.vy = -589;
@@ -275,6 +277,7 @@ function update(dt) {
     p.x = clip(p.x + p.vx * dt, 36, goal);
     p.y += p.vy * dt;
     p.land = -1;
+    // Land only when crossing a roof from above.
     if (p.vy >= 0)
       for (let j = 0; j < roofs.length; j++) {
         let [x, y, w] = roofs[j];

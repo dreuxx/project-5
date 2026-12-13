@@ -20,7 +20,6 @@ export default function Sources() {
               <strong>The structure · PDB 1EHZ</strong>
               <small>Shi and Moore, 2000 · RCSB Protein Data Bank</small>
             </span>
-            <span aria-hidden="true">↗</span>
           </a>
         </li>
         <li>
@@ -29,7 +28,6 @@ export default function Sources() {
               <strong>What is RNA?</strong>
               <small>National Human Genome Research Institute</small>
             </span>
-            <span aria-hidden="true">↗</span>
           </a>
         </li>
         <li>
@@ -38,7 +36,6 @@ export default function Sources() {
               <strong>From RNA to protein</strong>
               <small>Molecular Biology of the Cell · NCBI Bookshelf</small>
             </span>
-            <span aria-hidden="true">↗</span>
           </a>
         </li>
       </ol>

@@ -25,7 +25,7 @@ export default function ViewerControls({
       </div>
       <div className="viewer-actions">
         <button type="button" onClick={onRotateStep}>
-          Rotate 30° <span aria-hidden="true">↻</span>
+          Rotate 30°
         </button>
         <button
           type="button"

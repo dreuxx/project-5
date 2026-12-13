@@ -2,6 +2,7 @@ import useObservations from "../hooks/useObservations";
 import { SignIn, SignOut } from "./Account";
 import ObservationForm from "./ObservationForm";
 import ObservationList from "./ObservationList";
+import MyStructures from "./MyStructures";
 import "./notebook.css";
 
 function MyNotes({ userId, view, ready, onRestore }) {
@@ -17,6 +18,9 @@ function MyNotes({ userId, view, ready, onRestore }) {
             Reload notes
           </button>
         </p>
+      )}
+      {loaded && notes.length > 0 && (
+        <MyStructures notes={notes} onRestore={onRestore} />
       )}
       <div className="notebook-grid">
         <ObservationForm

@@ -29,7 +29,9 @@ export function SignIn({ error }) {
       }
     } catch (err) {
       setFeedback(
-        err.message || "Could not reach the sign-in service. Please retry.",
+        err.message === "Failed to fetch"
+          ? "Could not reach the sign-in service. Check your connection and try again."
+          : err.message || "Sign-in failed. Please retry.",
       );
     } finally {
       setBusy(false);

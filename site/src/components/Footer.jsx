@@ -6,7 +6,7 @@ export default function Footer() {
         <span>Giovanny Rodríguez · Molecular notebook</span>
       </p>
       <a href="#inicio">
-        Back to top <span aria-hidden="true">↑</span>
+        Back to top
       </a>
     </footer>
   );

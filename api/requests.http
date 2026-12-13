@@ -1,25 +1,33 @@
+# REST Client: use your own test session in a local environment, not in this file.
 @base = http://localhost:3001
-@id = REPLACE_WITH_ID_FROM_POST
-###
-GET {{base}}/
-###
+@bearer = {{$processEnv NOTEBOOK_TEST_TOKEN}}
+
+### Health
+GET {{base}}/health
+
+### Save an observation
+# @name save
 POST {{base}}/api/observations
+Authorization: Bearer {{bearer}}
 Content-Type: application/json
 
-{"pdb_code":"1EHZ","chain_id":"A","rotation":30,"highlighted":false,"note":"The bend is visible."}
-###
+{"pdb_code":"1EHZ","chain_id":"A","rotation":30,"highlighted":true,"note":"The orange section is near the tip."}
+
+### Read my collection
 GET {{base}}/api/observations?pdb=1EHZ
-###
-GET {{base}}/api/observations/{{id}}
-###
-PATCH {{base}}/api/observations/{{id}}
+Authorization: Bearer {{bearer}}
+
+### Read this observation
+GET {{base}}/api/observations/{{save.response.body.$.id}}
+Authorization: Bearer {{bearer}}
+
+### Update my observation
+PATCH {{base}}/api/observations/{{save.response.body.$.id}}
+Authorization: Bearer {{bearer}}
 Content-Type: application/json
 
-{"note":"I rotated it another 30 degrees."}
-###
-DELETE {{base}}/api/observations/{{id}}
-###
-POST {{base}}/api/observations
-Content-Type: application/json
+{"note":"I can see the anticodon at this angle."}
 
-{"note":""}
+### Remove this test observation
+DELETE {{base}}/api/observations/{{save.response.body.$.id}}
+Authorization: Bearer {{bearer}}

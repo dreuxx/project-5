@@ -15,6 +15,9 @@ export default function ObservationList({
   const [search, setSearch] = useState("");
   const [confirmId, setConfirmId] = useState(null);
   const heading = useRef(null);
+  const structures = new Set(
+    observations.map((note) => note.linkedStructure.id),
+  ).size;
   const query = search.trim().toLowerCase();
   const filtered = observations.filter(
     (observation) =>
@@ -46,8 +49,8 @@ export default function ObservationList({
         <span className="note-total">{observations.length}</span>
       </h3>
       <p className="session-note">
-        Private · {new Set(observations.map((n) => n.linkedStructure.id)).size}{" "}
-        structures in this collection.
+        Private · {structures} {structures === 1 ? "structure" : "structures"}{" "}
+        in this collection.
       </p>
       {observations.length > 0 && (
         <div className="note-toolbar">
@@ -72,8 +75,7 @@ export default function ObservationList({
             </select>
           </label>
           <button type="button" onClick={() => setNewestFirst(!newestFirst)}>
-            {newestFirst ? "Newest first" : "Oldest first"}{" "}
-            <span aria-hidden="true">↕</span>
+            {newestFirst ? "Newest first" : "Oldest first"}
           </button>
         </div>
       )}
@@ -133,29 +135,34 @@ export default function ObservationList({
               ) : (
                 <p className="saved-text">{observation.text}</p>
               )}
-              <div className="note-actions">
-                <button
-                  type="button"
-                  disabled={busy}
-                  onClick={() => {
-                    setConfirmId(null);
-                    setDraft(observation.text);
-                    setEditing(observation.id);
-                  }}
-                >
-                  Edit
-                </button>
-                <button type="button" onClick={() => restoreView(observation)}>
-                  Restore view
-                </button>
-                <button
-                  type="button"
-                  disabled={busy}
-                  onClick={() => setConfirmId(observation.id)}
-                >
-                  Remove
-                </button>
-              </div>
+              {editing !== observation.id && confirmId !== observation.id && (
+                <div className="note-actions">
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() => {
+                      setConfirmId(null);
+                      setDraft(observation.text);
+                      setEditing(observation.id);
+                    }}
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => restoreView(observation)}
+                  >
+                    Restore view
+                  </button>
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() => setConfirmId(observation.id)}
+                  >
+                    Remove
+                  </button>
+                </div>
+              )}
               {confirmId === observation.id && (
                 <div
                   className="note-actions"

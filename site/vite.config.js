@@ -22,5 +22,16 @@ export default defineConfig(({ mode }) => {
     (!key || !env.VITE_API_URL || !env.VITE_SUPABASE_URL)
   )
     throw new Error("Set the three site variables before deploying.");
-  return { plugins: [react()] };
+  return {
+    plugins: [react()],
+    build: {
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [{ name: "supabase", test: /node_modules\/@supabase\// }],
+          },
+        },
+      },
+    },
+  };
 });

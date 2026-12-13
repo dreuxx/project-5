@@ -66,7 +66,7 @@
   gap: 10px 24px;
   flex-wrap: wrap;
 }
-#notebook .button {
+#notebook .account-form .button {
   margin: 0;
   border: none;
 }
@@ -152,4 +152,63 @@
   .nav-links .account-link {
     padding: 10px 14px;
   }
+}
+
+#notebook
+  :is(
+    label,
+    .session-note,
+    .note-actions button,
+    .note-toolbar button,
+    select,
+    .form-feedback,
+    .note-intro
+  ) {
+  font-size: 0.9rem;
+}
+#notebook :is(.saved-view, .note-details) {
+  font-size: 0.81rem;
+}
+#notebook .note-form textarea {
+  font-size: 1rem;
+}
+.hero-figure .figure-heading,
+.hero-figure figcaption {
+  font-size: 0.76rem;
+}
+
+.my-structures {
+  margin: 24px 0;
+  border-block: 1px solid var(--line);
+  padding: 14px 0;
+}
+.my-structures summary {
+  cursor: pointer;
+  font: 1.4rem var(--serif);
+  padding-block: 5px;
+}
+.my-structures > p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+.my-structures ul {
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+}
+.my-structures li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px;
+  background: #e9ecdf;
+  font-size: 0.94rem;
+  overflow-wrap: anywhere;
+}
+.my-structures strong {
+  font: bold 1rem var(--mono);
 }
