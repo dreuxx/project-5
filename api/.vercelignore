@@ -1,0 +1,8 @@
+node_modules
+dist
+.env*
+checks
+tests
+tools
+supabase
+*.http
