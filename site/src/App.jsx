@@ -1,4 +1,5 @@
 import { useCallback, useState } from "react";
+import useSession from "./hooks/useSession";
 import StructureLibrary from "./components/StructureLibrary";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -9,6 +10,13 @@ import Sources from "./components/Sources";
 import Footer from "./components/Footer";
 
 export default function App() {
+  const account = useSession();
+  return (
+    <Workspace key={account.session?.user.id ?? "visitor"} account={account} />
+  );
+}
+
+function Workspace({ account }) {
   const [selectedStructure, setSelectedStructure] = useState(null);
   const selectStructure = useCallback((structure) => {
     setSelectedStructure(structure);
@@ -21,7 +29,7 @@ export default function App() {
       <a className="skip-link" href="#contenido">
         Skip to content
       </a>
-      <Header />
+      <Header signedIn={!!account.session} />
       <main id="contenido" tabIndex={-1}>
         <Hero />
         <div className="reading-strip page-width">
@@ -34,6 +42,7 @@ export default function App() {
           </span>
         </div>
         <MolecularLab
+          account={account}
           selectedStructure={selectedStructure}
           onSelectStructure={selectStructure}
         />

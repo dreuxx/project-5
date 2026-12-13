@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { requestNotes, viewNote } from "../services/observations";
 
-export default function useObservations() {
+export default function useObservations(userId) {
   const [notes, setNotes] = useState([]);
   const [loaded, setLoaded] = useState(false);
   const [busy, setBusy] = useState(true);
@@ -11,7 +11,7 @@ export default function useObservations() {
     const controller = new AbortController();
     setBusy(true);
     setError("");
-    requestNotes("", { signal: controller.signal })
+    requestNotes(userId, "", { signal: controller.signal })
       .then((rows) => {
         if (!controller.signal.aborted) {
           setNotes(rows.map(viewNote).reverse());
@@ -25,12 +25,12 @@ export default function useObservations() {
         if (!controller.signal.aborted) setBusy(false);
       });
     return () => controller.abort();
-  }, [attempt]);
+  }, [attempt, userId]);
   async function change(method, id, body) {
     setBusy(true);
     setError("");
     try {
-      const row = await requestNotes(id ? "/" + id : "", {
+      const row = await requestNotes(userId, id ? "/" + id : "", {
         method,
         body: body && JSON.stringify(body),
       });

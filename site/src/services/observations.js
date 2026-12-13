@@ -1,8 +1,23 @@
-const base = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
-export async function requestNotes(path = "", options = {}) {
-  const response = await fetch(base + "/api/observations" + path, {
+import { apiUrl, supabase } from "./session";
+
+export async function requestNotes(userId, path = "", options = {}) {
+  const {
+    data: { session },
+    error,
+  } = await supabase.auth.getSession();
+  if (error || !session || session.user.id !== userId) {
+    throw new Error("Your session changed. Please sign in again.");
+  }
+  const timeout = AbortSignal.timeout(15000);
+  const response = await fetch(apiUrl + "/api/observations" + path, {
     ...options,
-    headers: options.body ? { "Content-Type": "application/json" } : {},
+    signal: options.signal
+      ? AbortSignal.any([timeout, options.signal])
+      : timeout,
+    headers: {
+      Authorization: "Bearer " + session.access_token,
+      ...(options.body && { "Content-Type": "application/json" }),
+    },
   });
   if (!response.headers.get("content-type")?.includes("application/json"))
     throw new Error("The notebook API did not return JSON. Check its address.");
@@ -13,6 +28,7 @@ export async function requestNotes(path = "", options = {}) {
 export function viewNote(row) {
   return {
     id: row.id,
+    date: row.created_at,
     text: row.note,
     linkedStructure: { id: row.pdb_code, title: row.pdb_code },
     chainId: row.chain_id,

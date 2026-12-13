@@ -7,21 +7,21 @@ export default function Hero() {
     >
       <div className="hero-copy">
         <p className="eyebrow">
-          <span className="small-dot" aria-hidden="true"></span> A small
-          molecular notebook
+          <span className="small-dot" aria-hidden="true"></span> A molecular
+          notebook
         </p>
         <h1 id="titulo-principal">
           RNA also has an <em>architecture.</em>
         </h1>
         <p className="hero-text">
-          A strand folds, finds its shape, and gets to work. Looking closely
-          helps us understand how life works at a scale we cannot see.
+          Turn a strand of RNA in three dimensions. Mark the bend you notice and
+          save the exact view in your private notebook.
         </p>
         <a className="button" href="#explorar">
-          Open the molecular notebook <span aria-hidden="true">↗</span>
+          Explore the molecule <span aria-hidden="true">↗</span>
         </a>
         <p className="hero-note">
-          Structure, four bases, and three protagonists.
+          <a href="#notebook">Open my notebook</a>
         </p>
       </div>
       <figure className="hero-figure">

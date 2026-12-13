@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 
 const links = [
-  { id: "biblioteca", number: "04", label: "Archive" },
   { id: "explorar", number: "01", label: "Explore" },
   { id: "conceptos", number: "02", label: "The essentials" },
   { id: "tipos", number: "03", label: "Types of RNA" },
+  { id: "biblioteca", number: "04", label: "Archive" },
 ];
 
-export default function Header() {
+export default function Header({ signedIn }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(
     () => window.matchMedia("(max-width: 640px)").matches,
@@ -96,6 +96,11 @@ export default function Header() {
               </a>
             </li>
           ))}
+          <li>
+            <a className="account-link" onClick={closeMenu} href="#notebook">
+              {signedIn ? "My notebook" : "Sign in"}
+            </a>
+          </li>
         </ul>
       </nav>
     </header>

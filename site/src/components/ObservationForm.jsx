@@ -5,7 +5,7 @@ export default function ObservationForm({
   disabled = false,
   rotation,
   highlighted,
-  selectedStructure,
+  chainId,
   onSave,
 }) {
   const [note, setNote] = useState("");
@@ -19,23 +19,24 @@ export default function ObservationForm({
     if (!text) {
       setHasError(true);
       setFeedback("Write a short observation before saving.");
-      noteInput.current.focus();
+      noteInput.current?.focus();
       return;
     }
     if ((await onSave(text)) === false) {
+      setHasError(true);
       setFeedback("Your observation was not saved. Your text is still here.");
       return;
     }
     setNote("");
     setHasError(false);
     setFeedback("Observation saved with the current view.");
-    noteInput.current.focus();
+    noteInput.current?.focus();
   }
 
   return (
     <form className="note-form" onSubmit={handleSubmit} noValidate>
       <p className="eyebrow">Your field notes</p>
-      <h3>Keep a closer look.</h3>
+      <h3>Save this view.</h3>
       <p className="note-intro">
         Write what you notice. Save the note with this angle and highlight
         setting.
@@ -59,10 +60,10 @@ export default function ObservationForm({
       />
       <div className="note-details">
         <p className="view-summary">
-          Viewer {viewerId}: {rotation}° ·{" "}
+          {viewerId} · Chain {chainId ?? "—"} · {rotation}° ·{" "}
           {highlighted ? "anticodon highlighted" : "whole strand"}
         </p>
-        <p>Linked record: {selectedStructure?.id ?? "none"}</p>
+
         <span id="note-count">{note.length}/240</span>
       </div>
       <button className="button" type="submit" disabled={disabled}>

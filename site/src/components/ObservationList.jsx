@@ -12,16 +12,25 @@ export default function ObservationList({
   const [announcement, setAnnouncement] = useState("");
   const [editing, setEditing] = useState(null);
   const [draft, setDraft] = useState("");
+  const [search, setSearch] = useState("");
+  const [confirmId, setConfirmId] = useState(null);
   const heading = useRef(null);
+  const query = search.trim().toLowerCase();
   const filtered = observations.filter(
-    (observation) => filter === "all" || observation.highlighted,
+    (observation) =>
+      (filter === "all" || observation.highlighted) &&
+      [observation.linkedStructure.id, observation.text]
+        .join(" ")
+        .toLowerCase()
+        .includes(query),
   );
   const visible = newestFirst ? [...filtered].reverse() : filtered;
 
   async function removeNote(id) {
     if (!(await onRemove(id))) return;
     setAnnouncement("Observation removed.");
-    heading.current.focus();
+    setConfirmId(null);
+    heading.current?.focus();
   }
 
   function restoreView(observation) {
@@ -37,10 +46,20 @@ export default function ObservationList({
         <span className="note-total">{observations.length}</span>
       </h3>
       <p className="session-note">
-        Shared class notebook. Observations stay here after a reload.
+        Private · {new Set(observations.map((n) => n.linkedStructure.id)).size}{" "}
+        structures in this collection.
       </p>
       {observations.length > 0 && (
         <div className="note-toolbar">
+          <label className="note-search">
+            Search my observations
+            <input
+              type="search"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="PDB code or words in your notes"
+            />
+          </label>
           <label htmlFor="note-filter">
             Show
             <select
@@ -62,7 +81,7 @@ export default function ObservationList({
         <p className="empty-notes">
           {observations.length === 0
             ? "Nothing saved yet. Rotate the molecule and write your first observation."
-            : "No saved observations have the anticodon highlighted. Choose All observations to see the rest."}
+            : "No matching observations. Clear the search or change the filter."}
         </p>
       ) : (
         <ul className="observation-list">
@@ -75,9 +94,12 @@ export default function ObservationList({
                   : "whole strand"}
               </p>
               <p className="saved-view">
-                Viewer: {observation.linkedStructure?.id ?? "1EHZ"} · Chain:{" "}
-                {observation.chainId ?? "A"} · Linked record:{" "}
-                {observation.linkedStructure?.id ?? "none"}
+                {observation.linkedStructure.id} · Chain {observation.chainId} ·{" "}
+                <time dateTime={observation.date}>
+                  {new Date(observation.date).toLocaleDateString("en-US", {
+                    dateStyle: "medium",
+                  })}
+                </time>
               </p>
               {editing === observation.id ? (
                 <form
@@ -116,6 +138,7 @@ export default function ObservationList({
                   type="button"
                   disabled={busy}
                   onClick={() => {
+                    setConfirmId(null);
                     setDraft(observation.text);
                     setEditing(observation.id);
                   }}
@@ -128,11 +151,30 @@ export default function ObservationList({
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => removeNote(observation.id)}
+                  onClick={() => setConfirmId(observation.id)}
                 >
                   Remove
                 </button>
               </div>
+              {confirmId === observation.id && (
+                <div
+                  className="note-actions"
+                  role="group"
+                  aria-label="Confirm removal"
+                >
+                  <span>Delete this note?</span>
+                  <button type="button" onClick={() => setConfirmId(null)}>
+                    Keep it
+                  </button>
+                  <button
+                    type="button"
+                    disabled={busy}
+                    onClick={() => removeNote(observation.id)}
+                  >
+                    Delete note
+                  </button>
+                </div>
+              )}
             </li>
           ))}
         </ul>
