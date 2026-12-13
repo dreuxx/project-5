@@ -69,7 +69,9 @@ Deploy each folder as a separate Vercel project with `npx vercel --prod` from th
 
 ## Hidden story
 
-Find the orange fox on the tRNA illustration. **Tomorrow, the Sea / Mañana, el mar** opens only on demand. Run with A/D or the arrow keys. Hold Space to glide and release it to land. Use the wind to rise. Reach the lighthouse, or find all three folded boats for a second ending. Pause to switch languages or return to the notebook. On mobile, use the on-screen buttons. An unfinished note stays in React while the game is open.
+Select the small orange fox by the tRNA illustration. **Tomorrow, the Sea / Mañana, el mar** opens on demand and leaves your note draft in React. The adventure runs in Canvas without a login or network calls. Use A/D or the arrows to move, hold Space to glide, release to land, and press again for a second jump starting in the forest. In the storm, X or Shift dashes through ink. Pause with Escape or P. On phones, use two fingers. The map shows unlocked pages and collected boats. The optional assist setting prevents ink damage and holds leaves in place.
+
+The 30 pages include a three-part encounter with Smudge. The browser stores lantern checkpoints, boats, completed pages and preferences locally, separately from the authenticated notebook. Progress belongs to that browser and origin; it is shared by anyone playing there. A standalone copy has a separate save. To create one, run `node tools/export-game.mjs ../Manana-el-mar.html` from `site` with an unused output filename. See [the game guide](docs/JUEGO.md).
 
 ## Sources
 

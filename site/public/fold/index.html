@@ -1,61 +1,85 @@
 <!doctype html>
 <html lang="es">
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Mañana, el mar · Un secreto entre páginas</title>
-  <link rel="stylesheet" href="./game.css" />
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Mañana, el mar</title>
+    <link rel="stylesheet" href="./game.css" />
+  </head>
   <body>
-    <div id="game" hidden>
-      <canvas
-        id="sheet"
-        aria-label="Guía al zorro por los tejados hasta el faro. Muévete con las flechas y mantén espacio para planear."
-      ></canvas>
+    <main id="game">
+      <canvas id="sheet" aria-label="Mañana, el mar"></canvas>
       <div id="grain"></div>
-      <div id="hud">
-        <div id="score">
-          <svg viewBox="0 0 40 32" aria-hidden="true">
-            <path fill="#fff2ce" d="M0 14L17 19L24 8L30 17L40 14L31 26L10 26Z" />
-            <path fill="#e89d50" d="M0 14L17 19L40 14L12 26Z" /></svg
-          ><span id="count">0 / 3</span>
+      <section id="cover" hidden>
+        <div class="paper">
+          <div class="folio" id="edition"></div>
+          <h1 id="bookName"></h1>
+          <p id="premise"></p>
+          <div class="actions">
+            <button class="primary" id="start"></button><button class="outline" id="atlas"></button>
+          </div>
+          <div class="small" id="progress"></div>
+          <button id="leave" class="quiet"></button>
         </div>
-        <div>
-          <button id="language">ES</button><button id="sound" aria-label="Silenciar"></button>
-          <button id="pause" aria-label="Pausa">
-            <svg viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" style="stroke-width: 3.4" /></svg>
+      </section>
+      <header>
+        <div id="badge" hidden>
+          <div>
+            <b id="where"></b>
+            <div id="track"></div>
+          </div>
+          <span id="score"
+            ><svg viewBox="0 0 40 32" width="29" height="25">
+              <path fill="#fff2ce" d="M0 14L17 19L24 8L30 17L40 14L31 26L10 26Z" />
+              <path fill="#e89d50" d="M0 14L17 19L40 14L12 26Z" /></svg
+            ><span id="count"></span
+          ></span>
+        </div>
+        <div id="tools">
+          <button id="language">ES</button>
+          <button id="sound"></button>
+          <button id="pause" hidden>
+            <svg viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="3.4" /></svg>
           </button>
         </div>
+      </header>
+      <div id="hint" hidden></div>
+      <div id="notice" aria-live="polite"></div>
+      <div id="touch" hidden>
+        <button data-key="left">
+          <svg viewBox="0 0 24 24"><path d="M18 4L6 12 18 20Z" /></svg>
+        </button>
+        <button data-key="right">
+          <svg viewBox="0 0 24 24"><path d="M6 4L18 12 6 20Z" /></svg>
+        </button>
+        <button data-key="dash">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 5L11 12 4 19M12 5L19 12 12 19" fill="none" stroke="currentColor" stroke-width="3" />
+          </svg>
+        </button>
+        <button data-key="jump"></button>
       </div>
-      <div id="writing" aria-live="polite">
-        <b>Mañana, el mar</b><i>«Mañana te dibujo el mar», escribió la niña.</i>
-      </div>
-      <div id="hint"></div>
-      <div id="touch">
-        <button data-control="l" aria-label="Izquierda">
-          <svg viewBox="0 0 24 24"><path d="M19 4L5 12 19 20Z" /></svg></button
-        ><button data-control="r" aria-label="Derecha">
-          <svg viewBox="0 0 24 24"><path d="M5 4L19 12 5 20Z" /></svg></button
-        ><button data-control="j" aria-label="Saltar y mantener para planear">Saltar</button>
-      </div>
-      <div id="glass" hidden>
-        <div class="pop" role="dialog" aria-modal="true" aria-labelledby="title">
-          <button id="switch" lang="es">Español</button>
-          <div id="sub" class="mono"></div>
+      <section id="glass" hidden>
+        <div id="card" role="dialog" aria-modal="true" aria-labelledby="title">
+          <button id="switch" class="quiet"></button>
+          <div class="folio" id="sub"></div>
           <h2 id="title"></h2>
-          <canvas
-            id="drawing"
-            width="760"
-            height="228"
-            aria-label="El zorro y el mar al atardecer."
-            hidden
-          ></canvas>
+          <canvas id="drawing" width="760" height="228" hidden></canvas>
           <p id="story"></p>
-          <button id="resume"></button><button id="back">Volver al cuaderno</button>
+          <p id="tip"></p>
+          <div id="index" hidden></div>
+          <div class="actions" id="choices"></div>
+          <div class="small" id="saved"></div>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
+    <script src="./pages.js"></script>
+    <script src="./motion.js"></script>
     <script src="./art.js"></script>
     <script src="./world.js"></script>
     <script src="./story.js"></script>
+    <script src="./journal.js"></script>
+    <script src="./audio.js"></script>
     <script src="./play.js"></script>
   </body>
 </html>

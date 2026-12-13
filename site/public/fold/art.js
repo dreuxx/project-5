@@ -9,21 +9,21 @@ let c = ctx,
   shift,
   cam = 0,
   t = 0,
-  clock = 0,
   mode = "book";
 const { sin, cos, PI, abs, max, min, floor, ceil } = Math,
   tau = PI * 2,
   clip = (v, a, b) => max(a, min(v, b));
 const reduced = matchMedia("(prefers-reduced-motion:reduce)").matches;
-const touch = () => getComputedStyle($("touch")).display !== "none";
+const touch = () => matchMedia("(pointer: coarse), (max-width: 780px)").matches;
 function resize() {
   const s = min(devicePixelRatio || 1, 2, 2200 / innerWidth),
     w = innerWidth,
     h = innerHeight;
-  K = min(w / 505, h / 590);
+  K = min(w / (mode === "book" ? 505 : 665), h / 590);
   W = w / K;
   H = h / K;
   shift = (H - 590) * 0.49;
+  if (mode === "book" && w < 741 && h > w) shift = max(shift, H * 0.85 - 405);
   sheet.width = Math.round(w * s);
   sheet.height = Math.round(h * s);
   ctx.setTransform(s * K, 0, 0, s * K, 0, 0);
