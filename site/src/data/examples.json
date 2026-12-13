@@ -1,0 +1,6522 @@
+{
+  "1EHZ": {
+    "entry": {
+      "id": "1EHZ",
+      "title": "The crystal structure of yeast phenylalanine tRNA at 1.93 A resolution",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.93,
+      "released": "2000-10-02"
+    },
+    "chains": [
+      {
+        "id": "A",
+        "authorId": "A",
+        "points": [
+          {
+            "key": "A:1:.",
+            "residue": 1,
+            "sequence": 1,
+            "position": [
+              -16.20888,
+              -0.42089,
+              25.52046
+            ]
+          },
+          {
+            "key": "A:2:.",
+            "residue": 2,
+            "sequence": 2,
+            "position": [
+              -10.34088,
+              -1.57689,
+              27.26046
+            ]
+          },
+          {
+            "key": "A:3:.",
+            "residue": 3,
+            "sequence": 3,
+            "position": [
+              -4.40788,
+              -3.20889,
+              25.63346
+            ]
+          },
+          {
+            "key": "A:4:.",
+            "residue": 4,
+            "sequence": 4,
+            "position": [
+              -0.42788,
+              -5.01789,
+              21.32546
+            ]
+          },
+          {
+            "key": "A:5:.",
+            "residue": 5,
+            "sequence": 5,
+            "position": [
+              0.75012,
+              -6.80789,
+              15.40246
+            ]
+          },
+          {
+            "key": "A:6:.",
+            "residue": 6,
+            "sequence": 6,
+            "position": [
+              -0.59788,
+              -5.25189,
+              9.77646
+            ]
+          },
+          {
+            "key": "A:7:.",
+            "residue": 7,
+            "sequence": 7,
+            "position": [
+              -3.12188,
+              -1.79989,
+              5.31246
+            ]
+          },
+          {
+            "key": "A:8:.",
+            "residue": 8,
+            "sequence": 8,
+            "position": [
+              -1.07188,
+              2.58411,
+              0.83946
+            ]
+          },
+          {
+            "key": "A:9:.",
+            "residue": 9,
+            "sequence": 9,
+            "position": [
+              -2.64588,
+              2.56311,
+              -5.88454
+            ]
+          },
+          {
+            "key": "A:10:.",
+            "residue": 10,
+            "sequence": 10,
+            "position": [
+              -8.11888,
+              -1.27689,
+              -8.07954
+            ]
+          },
+          {
+            "key": "A:11:.",
+            "residue": 11,
+            "sequence": 11,
+            "position": [
+              -7.08588,
+              -7.04389,
+              -5.56754
+            ]
+          },
+          {
+            "key": "A:12:.",
+            "residue": 12,
+            "sequence": 12,
+            "position": [
+              -3.05588,
+              -10.10789,
+              -2.19454
+            ]
+          },
+          {
+            "key": "A:13:.",
+            "residue": 13,
+            "sequence": 13,
+            "position": [
+              1.92512,
+              -8.13589,
+              0.97346
+            ]
+          },
+          {
+            "key": "A:14:.",
+            "residue": 14,
+            "sequence": 14,
+            "position": [
+              7.43512,
+              -5.83689,
+              1.83746
+            ]
+          },
+          {
+            "key": "A:15:.",
+            "residue": 15,
+            "sequence": 15,
+            "position": [
+              11.09712,
+              -1.40389,
+              3.07846
+            ]
+          },
+          {
+            "key": "A:16:.",
+            "residue": 16,
+            "sequence": 16,
+            "position": [
+              13.33712,
+              2.83411,
+              4.56446
+            ]
+          },
+          {
+            "key": "A:17:.",
+            "residue": 17,
+            "sequence": 17,
+            "position": [
+              16.99912,
+              6.23411,
+              7.36146
+            ]
+          },
+          {
+            "key": "A:18:.",
+            "residue": 18,
+            "sequence": 18,
+            "position": [
+              12.92312,
+              9.76011,
+              7.11346
+            ]
+          },
+          {
+            "key": "A:19:.",
+            "residue": 19,
+            "sequence": 19,
+            "position": [
+              12.92812,
+              12.85611,
+              1.61846
+            ]
+          },
+          {
+            "key": "A:20:.",
+            "residue": 20,
+            "sequence": 20,
+            "position": [
+              13.35212,
+              11.22711,
+              -4.93954
+            ]
+          },
+          {
+            "key": "A:21:.",
+            "residue": 21,
+            "sequence": 21,
+            "position": [
+              8.44512,
+              8.34911,
+              -5.20854
+            ]
+          },
+          {
+            "key": "A:22:.",
+            "residue": 22,
+            "sequence": 22,
+            "position": [
+              9.11512,
+              2.26411,
+              -7.20754
+            ]
+          },
+          {
+            "key": "A:23:.",
+            "residue": 23,
+            "sequence": 23,
+            "position": [
+              9.52812,
+              -3.67689,
+              -8.53154
+            ]
+          },
+          {
+            "key": "A:24:.",
+            "residue": 24,
+            "sequence": 24,
+            "position": [
+              7.13612,
+              -9.02989,
+              -10.04154
+            ]
+          },
+          {
+            "key": "A:25:.",
+            "residue": 25,
+            "sequence": 25,
+            "position": [
+              1.99312,
+              -11.37689,
+              -12.29754
+            ]
+          },
+          {
+            "key": "A:26:.",
+            "residue": 26,
+            "sequence": 26,
+            "position": [
+              -3.23888,
+              -9.38489,
+              -14.64554
+            ]
+          },
+          {
+            "key": "A:27:.",
+            "residue": 27,
+            "sequence": 27,
+            "position": [
+              -5.58288,
+              -5.27389,
+              -18.46754
+            ]
+          },
+          {
+            "key": "A:28:.",
+            "residue": 28,
+            "sequence": 28,
+            "position": [
+              -4.25888,
+              -1.55289,
+              -23.54254
+            ]
+          },
+          {
+            "key": "A:29:.",
+            "residue": 29,
+            "sequence": 29,
+            "position": [
+              0.20712,
+              -0.64289,
+              -27.76154
+            ]
+          },
+          {
+            "key": "A:30:.",
+            "residue": 30,
+            "sequence": 30,
+            "position": [
+              5.75612,
+              -1.65589,
+              -30.06954
+            ]
+          },
+          {
+            "key": "A:31:.",
+            "residue": 31,
+            "sequence": 31,
+            "position": [
+              10.16912,
+              -5.80389,
+              -31.08854
+            ]
+          },
+          {
+            "key": "A:32:.",
+            "residue": 32,
+            "sequence": 32,
+            "position": [
+              10.53512,
+              -11.61389,
+              -32.36754
+            ]
+          },
+          {
+            "key": "A:33:.",
+            "residue": 33,
+            "sequence": 33,
+            "position": [
+              7.28012,
+              -16.55689,
+              -34.65854
+            ]
+          },
+          {
+            "key": "A:34:.",
+            "residue": 34,
+            "sequence": 34,
+            "position": [
+              3.11812,
+              -16.32589,
+              -39.95154
+            ]
+          },
+          {
+            "key": "A:35:.",
+            "residue": 35,
+            "sequence": 35,
+            "position": [
+              -1.17788,
+              -15.30389,
+              -36.00454
+            ]
+          },
+          {
+            "key": "A:36:.",
+            "residue": 36,
+            "sequence": 36,
+            "position": [
+              -1.37588,
+              -15.95389,
+              -30.35354
+            ]
+          },
+          {
+            "key": "A:37:.",
+            "residue": 37,
+            "sequence": 37,
+            "position": [
+              -0.20088,
+              -17.37289,
+              -24.68154
+            ]
+          },
+          {
+            "key": "A:38:.",
+            "residue": 38,
+            "sequence": 38,
+            "position": [
+              4.60612,
+              -18.34189,
+              -20.98454
+            ]
+          },
+          {
+            "key": "A:39:.",
+            "residue": 39,
+            "sequence": 39,
+            "position": [
+              9.85712,
+              -15.85189,
+              -20.06254
+            ]
+          },
+          {
+            "key": "A:40:.",
+            "residue": 40,
+            "sequence": 40,
+            "position": [
+              13.17412,
+              -10.68189,
+              -20.80354
+            ]
+          },
+          {
+            "key": "A:41:.",
+            "residue": 41,
+            "sequence": 41,
+            "position": [
+              13.32112,
+              -4.48389,
+              -21.83554
+            ]
+          },
+          {
+            "key": "A:42:.",
+            "residue": 42,
+            "sequence": 42,
+            "position": [
+              10.59212,
+              0.78111,
+              -21.41654
+            ]
+          },
+          {
+            "key": "A:43:.",
+            "residue": 43,
+            "sequence": 43,
+            "position": [
+              5.88212,
+              4.61211,
+              -20.58454
+            ]
+          },
+          {
+            "key": "A:44:.",
+            "residue": 44,
+            "sequence": 44,
+            "position": [
+              0.79412,
+              6.53911,
+              -18.26554
+            ]
+          },
+          {
+            "key": "A:45:.",
+            "residue": 45,
+            "sequence": 45,
+            "position": [
+              -2.92188,
+              5.50611,
+              -13.54054
+            ]
+          },
+          {
+            "key": "A:46:.",
+            "residue": 46,
+            "sequence": 46,
+            "position": [
+              -3.26588,
+              6.18111,
+              -6.92954
+            ]
+          },
+          {
+            "key": "A:47:.",
+            "residue": 47,
+            "sequence": 47,
+            "position": [
+              -4.69488,
+              10.60311,
+              -2.24354
+            ]
+          },
+          {
+            "key": "A:48:.",
+            "residue": 48,
+            "sequence": 48,
+            "position": [
+              -1.13088,
+              6.77211,
+              1.46246
+            ]
+          },
+          {
+            "key": "A:49:.",
+            "residue": 49,
+            "sequence": 49,
+            "position": [
+              -5.38088,
+              5.35411,
+              4.02146
+            ]
+          },
+          {
+            "key": "A:50:.",
+            "residue": 50,
+            "sequence": 50,
+            "position": [
+              -7.95888,
+              10.79211,
+              5.54246
+            ]
+          },
+          {
+            "key": "A:51:.",
+            "residue": 51,
+            "sequence": 51,
+            "position": [
+              -7.81188,
+              16.01611,
+              8.54546
+            ]
+          },
+          {
+            "key": "A:52:.",
+            "residue": 52,
+            "sequence": 52,
+            "position": [
+              -5.05888,
+              19.90711,
+              12.11646
+            ]
+          },
+          {
+            "key": "A:53:.",
+            "residue": 53,
+            "sequence": 53,
+            "position": [
+              -0.00288,
+              21.07211,
+              15.12346
+            ]
+          },
+          {
+            "key": "A:54:.",
+            "residue": 54,
+            "sequence": 54,
+            "position": [
+              6.11812,
+              20.37811,
+              16.45746
+            ]
+          },
+          {
+            "key": "A:55:.",
+            "residue": 55,
+            "sequence": 55,
+            "position": [
+              11.22112,
+              20.48511,
+              13.21046
+            ]
+          },
+          {
+            "key": "A:56:.",
+            "residue": 56,
+            "sequence": 56,
+            "position": [
+              12.55812,
+              24.58711,
+              7.88946
+            ]
+          },
+          {
+            "key": "A:57:.",
+            "residue": 57,
+            "sequence": 57,
+            "position": [
+              9.65212,
+              20.31211,
+              4.59646
+            ]
+          },
+          {
+            "key": "A:58:.",
+            "residue": 58,
+            "sequence": 58,
+            "position": [
+              7.10212,
+              14.32011,
+              4.59446
+            ]
+          },
+          {
+            "key": "A:59:.",
+            "residue": 59,
+            "sequence": 59,
+            "position": [
+              3.44112,
+              8.82011,
+              4.23746
+            ]
+          },
+          {
+            "key": "A:60:.",
+            "residue": 60,
+            "sequence": 60,
+            "position": [
+              6.07512,
+              6.78411,
+              9.49646
+            ]
+          },
+          {
+            "key": "A:61:.",
+            "residue": 61,
+            "sequence": 61,
+            "position": [
+              8.46612,
+              8.66411,
+              15.05146
+            ]
+          },
+          {
+            "key": "A:62:.",
+            "residue": 62,
+            "sequence": 62,
+            "position": [
+              4.70512,
+              11.03211,
+              19.45546
+            ]
+          },
+          {
+            "key": "A:63:.",
+            "residue": 63,
+            "sequence": 63,
+            "position": [
+              -0.91388,
+              12.09811,
+              21.45546
+            ]
+          },
+          {
+            "key": "A:64:.",
+            "residue": 64,
+            "sequence": 64,
+            "position": [
+              -6.97288,
+              11.91711,
+              20.55046
+            ]
+          },
+          {
+            "key": "A:65:.",
+            "residue": 65,
+            "sequence": 65,
+            "position": [
+              -11.18888,
+              9.51811,
+              17.27146
+            ]
+          },
+          {
+            "key": "A:66:.",
+            "residue": 66,
+            "sequence": 66,
+            "position": [
+              -13.50588,
+              6.02511,
+              12.75346
+            ]
+          },
+          {
+            "key": "A:67:.",
+            "residue": 67,
+            "sequence": 67,
+            "position": [
+              -13.85788,
+              0.99311,
+              9.53146
+            ]
+          },
+          {
+            "key": "A:68:.",
+            "residue": 68,
+            "sequence": 68,
+            "position": [
+              -12.00888,
+              -4.71189,
+              8.22346
+            ]
+          },
+          {
+            "key": "A:69:.",
+            "residue": 69,
+            "sequence": 69,
+            "position": [
+              -9.59488,
+              -9.77189,
+              10.61146
+            ]
+          },
+          {
+            "key": "A:70:.",
+            "residue": 70,
+            "sequence": 70,
+            "position": [
+              -7.82888,
+              -13.72689,
+              15.01646
+            ]
+          },
+          {
+            "key": "A:71:.",
+            "residue": 71,
+            "sequence": 71,
+            "position": [
+              -7.48888,
+              -15.21789,
+              20.91246
+            ]
+          },
+          {
+            "key": "A:72:.",
+            "residue": 72,
+            "sequence": 72,
+            "position": [
+              -9.52388,
+              -13.81789,
+              26.66146
+            ]
+          },
+          {
+            "key": "A:73:.",
+            "residue": 73,
+            "sequence": 73,
+            "position": [
+              -13.66888,
+              -10.87989,
+              30.04846
+            ]
+          },
+          {
+            "key": "A:74:.",
+            "residue": 74,
+            "sequence": 74,
+            "position": [
+              -19.71388,
+              -9.11089,
+              30.19646
+            ]
+          },
+          {
+            "key": "A:75:.",
+            "residue": 75,
+            "sequence": 75,
+            "position": [
+              -24.61288,
+              -11.45789,
+              27.77946
+            ]
+          },
+          {
+            "key": "A:76:.",
+            "residue": 76,
+            "sequence": 76,
+            "position": [
+              -29.56988,
+              -11.27289,
+              29.78046
+            ]
+          }
+        ]
+      }
+    ],
+    "model": "1"
+  },
+  "1TRA": {
+    "entry": {
+      "id": "1TRA",
+      "title": "RESTRAINED REFINEMENT OF THE MONOCLINIC FORM OF YEAST PHENYLALANINE TRANSFER RNA. TEMPERATURE FACTORS AND DYNAMICS, COORDINATED WATERS, AND BASE-PAIR PROPELLER TWIST ANGLES",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 3,
+      "released": "1986-07-14"
+    },
+    "chains": [
+      {
+        "id": "A",
+        "authorId": "A",
+        "points": [
+          {
+            "key": "A:1:.",
+            "residue": 1,
+            "sequence": 1,
+            "position": [
+              -14.73482,
+              0.32436,
+              26.37255
+            ]
+          },
+          {
+            "key": "A:2:.",
+            "residue": 2,
+            "sequence": 2,
+            "position": [
+              -9.43482,
+              -1.42364,
+              27.69555
+            ]
+          },
+          {
+            "key": "A:3:.",
+            "residue": 3,
+            "sequence": 3,
+            "position": [
+              -4.19082,
+              -3.37864,
+              25.71155
+            ]
+          },
+          {
+            "key": "A:4:.",
+            "residue": 4,
+            "sequence": 4,
+            "position": [
+              -0.80182,
+              -5.64664,
+              21.57255
+            ]
+          },
+          {
+            "key": "A:5:.",
+            "residue": 5,
+            "sequence": 5,
+            "position": [
+              0.86418,
+              -6.48264,
+              15.51855
+            ]
+          },
+          {
+            "key": "A:6:.",
+            "residue": 6,
+            "sequence": 6,
+            "position": [
+              -0.42782,
+              -5.19364,
+              9.70955
+            ]
+          },
+          {
+            "key": "A:7:.",
+            "residue": 7,
+            "sequence": 7,
+            "position": [
+              -2.63482,
+              -1.63064,
+              4.93455
+            ]
+          },
+          {
+            "key": "A:8:.",
+            "residue": 8,
+            "sequence": 8,
+            "position": [
+              -1.09282,
+              2.43536,
+              0.70155
+            ]
+          },
+          {
+            "key": "A:9:.",
+            "residue": 9,
+            "sequence": 9,
+            "position": [
+              -2.72482,
+              2.14636,
+              -6.20945
+            ]
+          },
+          {
+            "key": "A:10:.",
+            "residue": 10,
+            "sequence": 10,
+            "position": [
+              -7.95782,
+              -1.02064,
+              -8.21345
+            ]
+          },
+          {
+            "key": "A:11:.",
+            "residue": 11,
+            "sequence": 11,
+            "position": [
+              -7.16082,
+              -6.93164,
+              -5.34645
+            ]
+          },
+          {
+            "key": "A:12:.",
+            "residue": 12,
+            "sequence": 12,
+            "position": [
+              -3.28582,
+              -10.20164,
+              -2.05845
+            ]
+          },
+          {
+            "key": "A:13:.",
+            "residue": 13,
+            "sequence": 13,
+            "position": [
+              1.51418,
+              -8.29064,
+              1.08555
+            ]
+          },
+          {
+            "key": "A:14:.",
+            "residue": 14,
+            "sequence": 14,
+            "position": [
+              7.57118,
+              -5.69964,
+              2.18155
+            ]
+          },
+          {
+            "key": "A:15:.",
+            "residue": 15,
+            "sequence": 15,
+            "position": [
+              10.86418,
+              -1.48364,
+              2.88755
+            ]
+          },
+          {
+            "key": "A:16:.",
+            "residue": 16,
+            "sequence": 16,
+            "position": [
+              14.78418,
+              2.03636,
+              6.85655
+            ]
+          },
+          {
+            "key": "A:17:.",
+            "residue": 17,
+            "sequence": 17,
+            "position": [
+              18.49018,
+              5.72236,
+              8.76455
+            ]
+          },
+          {
+            "key": "A:18:.",
+            "residue": 18,
+            "sequence": 18,
+            "position": [
+              12.95318,
+              9.71836,
+              7.64355
+            ]
+          },
+          {
+            "key": "A:19:.",
+            "residue": 19,
+            "sequence": 19,
+            "position": [
+              13.46218,
+              12.59836,
+              1.31855
+            ]
+          },
+          {
+            "key": "A:20:.",
+            "residue": 20,
+            "sequence": 20,
+            "position": [
+              13.65118,
+              11.01036,
+              -4.91245
+            ]
+          },
+          {
+            "key": "A:21:.",
+            "residue": 21,
+            "sequence": 21,
+            "position": [
+              8.86218,
+              8.09636,
+              -4.64745
+            ]
+          },
+          {
+            "key": "A:22:.",
+            "residue": 22,
+            "sequence": 22,
+            "position": [
+              9.04718,
+              2.05636,
+              -7.12345
+            ]
+          },
+          {
+            "key": "A:23:.",
+            "residue": 23,
+            "sequence": 23,
+            "position": [
+              9.76718,
+              -4.15064,
+              -8.45845
+            ]
+          },
+          {
+            "key": "A:24:.",
+            "residue": 24,
+            "sequence": 24,
+            "position": [
+              7.08918,
+              -9.27964,
+              -9.82545
+            ]
+          },
+          {
+            "key": "A:25:.",
+            "residue": 25,
+            "sequence": 25,
+            "position": [
+              1.76818,
+              -11.60664,
+              -12.09345
+            ]
+          },
+          {
+            "key": "A:26:.",
+            "residue": 26,
+            "sequence": 26,
+            "position": [
+              -3.31682,
+              -9.58864,
+              -15.25045
+            ]
+          },
+          {
+            "key": "A:27:.",
+            "residue": 27,
+            "sequence": 27,
+            "position": [
+              -5.69682,
+              -4.69364,
+              -18.52645
+            ]
+          },
+          {
+            "key": "A:28:.",
+            "residue": 28,
+            "sequence": 28,
+            "position": [
+              -4.32682,
+              -2.10664,
+              -23.79945
+            ]
+          },
+          {
+            "key": "A:29:.",
+            "residue": 29,
+            "sequence": 29,
+            "position": [
+              -0.31082,
+              -0.52764,
+              -27.91245
+            ]
+          },
+          {
+            "key": "A:30:.",
+            "residue": 30,
+            "sequence": 30,
+            "position": [
+              5.26418,
+              -1.13464,
+              -30.71645
+            ]
+          },
+          {
+            "key": "A:31:.",
+            "residue": 31,
+            "sequence": 31,
+            "position": [
+              9.65318,
+              -4.95364,
+              -32.19045
+            ]
+          },
+          {
+            "key": "A:32:.",
+            "residue": 32,
+            "sequence": 32,
+            "position": [
+              10.15218,
+              -10.92064,
+              -33.11645
+            ]
+          },
+          {
+            "key": "A:33:.",
+            "residue": 33,
+            "sequence": 33,
+            "position": [
+              7.39818,
+              -16.22264,
+              -35.66745
+            ]
+          },
+          {
+            "key": "A:34:.",
+            "residue": 34,
+            "sequence": 34,
+            "position": [
+              2.85018,
+              -15.76964,
+              -40.41145
+            ]
+          },
+          {
+            "key": "A:35:.",
+            "residue": 35,
+            "sequence": 35,
+            "position": [
+              -1.59982,
+              -14.88364,
+              -36.56245
+            ]
+          },
+          {
+            "key": "A:36:.",
+            "residue": 36,
+            "sequence": 36,
+            "position": [
+              -2.05782,
+              -14.78764,
+              -31.15745
+            ]
+          },
+          {
+            "key": "A:37:.",
+            "residue": 37,
+            "sequence": 37,
+            "position": [
+              -0.56482,
+              -17.32764,
+              -25.27345
+            ]
+          },
+          {
+            "key": "A:38:.",
+            "residue": 38,
+            "sequence": 38,
+            "position": [
+              4.22218,
+              -17.83364,
+              -21.94045
+            ]
+          },
+          {
+            "key": "A:39:.",
+            "residue": 39,
+            "sequence": 39,
+            "position": [
+              9.08818,
+              -15.25664,
+              -21.00845
+            ]
+          },
+          {
+            "key": "A:40:.",
+            "residue": 40,
+            "sequence": 40,
+            "position": [
+              12.91518,
+              -10.34464,
+              -21.38645
+            ]
+          },
+          {
+            "key": "A:41:.",
+            "residue": 41,
+            "sequence": 41,
+            "position": [
+              13.18318,
+              -4.30064,
+              -22.78445
+            ]
+          },
+          {
+            "key": "A:42:.",
+            "residue": 42,
+            "sequence": 42,
+            "position": [
+              10.56818,
+              1.00336,
+              -22.13545
+            ]
+          },
+          {
+            "key": "A:43:.",
+            "residue": 43,
+            "sequence": 43,
+            "position": [
+              6.19118,
+              4.46036,
+              -20.80645
+            ]
+          },
+          {
+            "key": "A:44:.",
+            "residue": 44,
+            "sequence": 44,
+            "position": [
+              0.85018,
+              6.28536,
+              -18.51945
+            ]
+          },
+          {
+            "key": "A:45:.",
+            "residue": 45,
+            "sequence": 45,
+            "position": [
+              -2.68482,
+              5.58536,
+              -13.51745
+            ]
+          },
+          {
+            "key": "A:46:.",
+            "residue": 46,
+            "sequence": 46,
+            "position": [
+              -3.19582,
+              6.01536,
+              -6.93445
+            ]
+          },
+          {
+            "key": "A:47:.",
+            "residue": 47,
+            "sequence": 47,
+            "position": [
+              -4.45682,
+              10.24136,
+              -2.00145
+            ]
+          },
+          {
+            "key": "A:48:.",
+            "residue": 48,
+            "sequence": 48,
+            "position": [
+              -0.85282,
+              6.70436,
+              1.60155
+            ]
+          },
+          {
+            "key": "A:49:.",
+            "residue": 49,
+            "sequence": 49,
+            "position": [
+              -5.05182,
+              5.32636,
+              3.78155
+            ]
+          },
+          {
+            "key": "A:50:.",
+            "residue": 50,
+            "sequence": 50,
+            "position": [
+              -8.07082,
+              10.84036,
+              5.58355
+            ]
+          },
+          {
+            "key": "A:51:.",
+            "residue": 51,
+            "sequence": 51,
+            "position": [
+              -7.69682,
+              15.84836,
+              8.89055
+            ]
+          },
+          {
+            "key": "A:52:.",
+            "residue": 52,
+            "sequence": 52,
+            "position": [
+              -4.72082,
+              20.03136,
+              12.62655
+            ]
+          },
+          {
+            "key": "A:53:.",
+            "residue": 53,
+            "sequence": 53,
+            "position": [
+              0.61818,
+              21.09036,
+              15.48655
+            ]
+          },
+          {
+            "key": "A:54:.",
+            "residue": 54,
+            "sequence": 54,
+            "position": [
+              6.58418,
+              20.38736,
+              16.83455
+            ]
+          },
+          {
+            "key": "A:55:.",
+            "residue": 55,
+            "sequence": 55,
+            "position": [
+              11.55218,
+              20.30736,
+              13.40155
+            ]
+          },
+          {
+            "key": "A:56:.",
+            "residue": 56,
+            "sequence": 56,
+            "position": [
+              13.18118,
+              24.32736,
+              7.92655
+            ]
+          },
+          {
+            "key": "A:57:.",
+            "residue": 57,
+            "sequence": 57,
+            "position": [
+              9.86018,
+              20.23136,
+              4.77755
+            ]
+          },
+          {
+            "key": "A:58:.",
+            "residue": 58,
+            "sequence": 58,
+            "position": [
+              7.27118,
+              14.30036,
+              4.94755
+            ]
+          },
+          {
+            "key": "A:59:.",
+            "residue": 59,
+            "sequence": 59,
+            "position": [
+              3.48518,
+              9.24536,
+              4.19755
+            ]
+          },
+          {
+            "key": "A:60:.",
+            "residue": 60,
+            "sequence": 60,
+            "position": [
+              6.38218,
+              6.93136,
+              9.65955
+            ]
+          },
+          {
+            "key": "A:61:.",
+            "residue": 61,
+            "sequence": 61,
+            "position": [
+              8.72418,
+              8.80936,
+              15.07155
+            ]
+          },
+          {
+            "key": "A:62:.",
+            "residue": 62,
+            "sequence": 62,
+            "position": [
+              5.09618,
+              10.90736,
+              19.78355
+            ]
+          },
+          {
+            "key": "A:63:.",
+            "residue": 63,
+            "sequence": 63,
+            "position": [
+              -0.65482,
+              12.10236,
+              21.32055
+            ]
+          },
+          {
+            "key": "A:64:.",
+            "residue": 64,
+            "sequence": 64,
+            "position": [
+              -6.74782,
+              11.91636,
+              20.56455
+            ]
+          },
+          {
+            "key": "A:65:.",
+            "residue": 65,
+            "sequence": 65,
+            "position": [
+              -11.39882,
+              9.75536,
+              16.94855
+            ]
+          },
+          {
+            "key": "A:66:.",
+            "residue": 66,
+            "sequence": 66,
+            "position": [
+              -13.49182,
+              5.96836,
+              12.77755
+            ]
+          },
+          {
+            "key": "A:67:.",
+            "residue": 67,
+            "sequence": 67,
+            "position": [
+              -14.17482,
+              0.80036,
+              9.53955
+            ]
+          },
+          {
+            "key": "A:68:.",
+            "residue": 68,
+            "sequence": 68,
+            "position": [
+              -12.56082,
+              -4.82064,
+              8.57555
+            ]
+          },
+          {
+            "key": "A:69:.",
+            "residue": 69,
+            "sequence": 69,
+            "position": [
+              -9.94382,
+              -9.93864,
+              10.75555
+            ]
+          },
+          {
+            "key": "A:70:.",
+            "residue": 70,
+            "sequence": 70,
+            "position": [
+              -7.92582,
+              -13.64864,
+              15.22255
+            ]
+          },
+          {
+            "key": "A:71:.",
+            "residue": 71,
+            "sequence": 71,
+            "position": [
+              -7.55282,
+              -14.78064,
+              21.18855
+            ]
+          },
+          {
+            "key": "A:72:.",
+            "residue": 72,
+            "sequence": 72,
+            "position": [
+              -9.82082,
+              -13.61864,
+              26.81355
+            ]
+          },
+          {
+            "key": "A:73:.",
+            "residue": 73,
+            "sequence": 73,
+            "position": [
+              -14.06482,
+              -10.00564,
+              30.68255
+            ]
+          },
+          {
+            "key": "A:74:.",
+            "residue": 74,
+            "sequence": 74,
+            "position": [
+              -20.52482,
+              -9.09664,
+              30.36055
+            ]
+          },
+          {
+            "key": "A:75:.",
+            "residue": 75,
+            "sequence": 75,
+            "position": [
+              -26.03382,
+              -11.82664,
+              29.27055
+            ]
+          },
+          {
+            "key": "A:76:.",
+            "residue": 76,
+            "sequence": 76,
+            "position": [
+              -31.83282,
+              -14.75764,
+              28.96255
+            ]
+          }
+        ]
+      }
+    ],
+    "model": "1"
+  },
+  "1GRZ": {
+    "entry": {
+      "id": "1GRZ",
+      "title": "A PREORGANIZED ACTIVE SITE IN THE CRYSTAL STRUCTURE OF THE TETRAHYMENA RIBOZYME",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 5,
+      "released": "1998-11-24"
+    },
+    "chains": [
+      {
+        "id": "A",
+        "authorId": "A",
+        "points": [
+          {
+            "key": "A:1:.",
+            "residue": 96,
+            "sequence": 1,
+            "position": [
+              -14.49957,
+              -17.38574,
+              16.43434
+            ]
+          },
+          {
+            "key": "A:2:.",
+            "residue": 97,
+            "sequence": 2,
+            "position": [
+              -19.98657,
+              -16.63174,
+              16.27634
+            ]
+          },
+          {
+            "key": "A:3:.",
+            "residue": 98,
+            "sequence": 3,
+            "position": [
+              -23.61357,
+              -12.74274,
+              18.29834
+            ]
+          },
+          {
+            "key": "A:4:.",
+            "residue": 99,
+            "sequence": 4,
+            "position": [
+              -26.71557,
+              -7.88674,
+              18.87034
+            ]
+          },
+          {
+            "key": "A:5:.",
+            "residue": 100,
+            "sequence": 5,
+            "position": [
+              -26.83457,
+              -1.75474,
+              19.53234
+            ]
+          },
+          {
+            "key": "A:6:.",
+            "residue": 101,
+            "sequence": 6,
+            "position": [
+              -23.01257,
+              2.04226,
+              17.21034
+            ]
+          },
+          {
+            "key": "A:7:.",
+            "residue": 102,
+            "sequence": 7,
+            "position": [
+              -22.75557,
+              6.63226,
+              13.44434
+            ]
+          },
+          {
+            "key": "A:8:.",
+            "residue": 103,
+            "sequence": 8,
+            "position": [
+              -19.90857,
+              8.01926,
+              8.94534
+            ]
+          },
+          {
+            "key": "A:9:.",
+            "residue": 104,
+            "sequence": 9,
+            "position": [
+              -18.41657,
+              9.73126,
+              3.82034
+            ]
+          },
+          {
+            "key": "A:10:.",
+            "residue": 105,
+            "sequence": 10,
+            "position": [
+              -13.27857,
+              11.10726,
+              0.20934
+            ]
+          },
+          {
+            "key": "A:11:.",
+            "residue": 106,
+            "sequence": 11,
+            "position": [
+              -7.93657,
+              9.71226,
+              -4.40666
+            ]
+          },
+          {
+            "key": "A:12:.",
+            "residue": 107,
+            "sequence": 12,
+            "position": [
+              -6.35657,
+              7.43226,
+              -9.04466
+            ]
+          },
+          {
+            "key": "A:13:.",
+            "residue": 108,
+            "sequence": 13,
+            "position": [
+              -0.23357,
+              6.99126,
+              -11.73766
+            ]
+          },
+          {
+            "key": "A:14:.",
+            "residue": 109,
+            "sequence": 14,
+            "position": [
+              2.73543,
+              1.60726,
+              -12.71966
+            ]
+          },
+          {
+            "key": "A:15:.",
+            "residue": 110,
+            "sequence": 15,
+            "position": [
+              7.19043,
+              -2.63974,
+              -11.64566
+            ]
+          },
+          {
+            "key": "A:16:.",
+            "residue": 111,
+            "sequence": 16,
+            "position": [
+              9.06143,
+              -8.26374,
+              -10.89066
+            ]
+          },
+          {
+            "key": "A:17:.",
+            "residue": 112,
+            "sequence": 17,
+            "position": [
+              8.13343,
+              -14.18974,
+              -10.37366
+            ]
+          },
+          {
+            "key": "A:18:.",
+            "residue": 113,
+            "sequence": 18,
+            "position": [
+              4.13543,
+              -18.30174,
+              -11.28966
+            ]
+          },
+          {
+            "key": "A:19:.",
+            "residue": 114,
+            "sequence": 19,
+            "position": [
+              -0.00657,
+              -22.93274,
+              -13.20466
+            ]
+          },
+          {
+            "key": "A:20:.",
+            "residue": 115,
+            "sequence": 20,
+            "position": [
+              -3.56857,
+              -25.26574,
+              -17.54266
+            ]
+          },
+          {
+            "key": "A:21:.",
+            "residue": 116,
+            "sequence": 21,
+            "position": [
+              -6.68757,
+              -24.07274,
+              -22.59566
+            ]
+          },
+          {
+            "key": "A:22:.",
+            "residue": 117,
+            "sequence": 22,
+            "position": [
+              -7.29557,
+              -20.78074,
+              -27.67866
+            ]
+          },
+          {
+            "key": "A:23:.",
+            "residue": 118,
+            "sequence": 23,
+            "position": [
+              -4.45957,
+              -17.02974,
+              -31.45666
+            ]
+          },
+          {
+            "key": "A:24:.",
+            "residue": 119,
+            "sequence": 24,
+            "position": [
+              1.55543,
+              -15.73374,
+              -34.06266
+            ]
+          },
+          {
+            "key": "A:25:.",
+            "residue": 120,
+            "sequence": 25,
+            "position": [
+              7.35243,
+              -16.21274,
+              -34.14266
+            ]
+          },
+          {
+            "key": "A:26:.",
+            "residue": 121,
+            "sequence": 26,
+            "position": [
+              12.62543,
+              -19.53874,
+              -33.63366
+            ]
+          },
+          {
+            "key": "A:27:.",
+            "residue": 122,
+            "sequence": 27,
+            "position": [
+              15.29443,
+              -25.83574,
+              -33.51566
+            ]
+          },
+          {
+            "key": "A:28:.",
+            "residue": 123,
+            "sequence": 28,
+            "position": [
+              18.00343,
+              -21.94774,
+              -34.33366
+            ]
+          },
+          {
+            "key": "A:29:.",
+            "residue": 124,
+            "sequence": 29,
+            "position": [
+              18.03743,
+              -16.46374,
+              -32.61066
+            ]
+          },
+          {
+            "key": "A:30:.",
+            "residue": 125,
+            "sequence": 30,
+            "position": [
+              17.80943,
+              -9.78574,
+              -30.64766
+            ]
+          },
+          {
+            "key": "A:31:.",
+            "residue": 126,
+            "sequence": 31,
+            "position": [
+              14.08543,
+              -10.97474,
+              -26.16566
+            ]
+          },
+          {
+            "key": "A:32:.",
+            "residue": 127,
+            "sequence": 32,
+            "position": [
+              14.40243,
+              -14.46874,
+              -20.84766
+            ]
+          },
+          {
+            "key": "A:33:.",
+            "residue": 128,
+            "sequence": 33,
+            "position": [
+              18.00143,
+              -16.80774,
+              -16.96866
+            ]
+          },
+          {
+            "key": "A:34:.",
+            "residue": 129,
+            "sequence": 34,
+            "position": [
+              23.70443,
+              -16.16774,
+              -14.13466
+            ]
+          },
+          {
+            "key": "A:35:.",
+            "residue": 130,
+            "sequence": 35,
+            "position": [
+              28.47743,
+              -17.35074,
+              -10.07166
+            ]
+          },
+          {
+            "key": "A:36:.",
+            "residue": 131,
+            "sequence": 36,
+            "position": [
+              32.31743,
+              -14.56974,
+              -13.77066
+            ]
+          },
+          {
+            "key": "A:37:.",
+            "residue": 132,
+            "sequence": 37,
+            "position": [
+              35.78843,
+              -10.17374,
+              -17.58366
+            ]
+          },
+          {
+            "key": "A:38:.",
+            "residue": 133,
+            "sequence": 38,
+            "position": [
+              36.28943,
+              -4.90474,
+              -19.79066
+            ]
+          },
+          {
+            "key": "A:39:.",
+            "residue": 134,
+            "sequence": 39,
+            "position": [
+              33.41143,
+              0.45026,
+              -21.69666
+            ]
+          },
+          {
+            "key": "A:40:.",
+            "residue": 135,
+            "sequence": 40,
+            "position": [
+              29.12043,
+              4.58126,
+              -22.32666
+            ]
+          },
+          {
+            "key": "A:41:.",
+            "residue": 136,
+            "sequence": 41,
+            "position": [
+              25.10643,
+              8.46926,
+              -19.37266
+            ]
+          },
+          {
+            "key": "A:42:.",
+            "residue": 137,
+            "sequence": 42,
+            "position": [
+              21.68343,
+              9.08426,
+              -14.25466
+            ]
+          },
+          {
+            "key": "A:43:.",
+            "residue": 138,
+            "sequence": 43,
+            "position": [
+              21.07743,
+              8.21426,
+              -8.10366
+            ]
+          },
+          {
+            "key": "A:44:.",
+            "residue": 139,
+            "sequence": 44,
+            "position": [
+              17.30043,
+              10.39726,
+              -5.36466
+            ]
+          },
+          {
+            "key": "A:45:.",
+            "residue": 140,
+            "sequence": 45,
+            "position": [
+              12.35243,
+              9.48526,
+              -1.68266
+            ]
+          },
+          {
+            "key": "A:46:.",
+            "residue": 141,
+            "sequence": 46,
+            "position": [
+              12.19643,
+              7.41026,
+              4.48534
+            ]
+          },
+          {
+            "key": "A:47:.",
+            "residue": 142,
+            "sequence": 47,
+            "position": [
+              15.08143,
+              8.30226,
+              10.26934
+            ]
+          },
+          {
+            "key": "A:48:.",
+            "residue": 143,
+            "sequence": 48,
+            "position": [
+              18.85943,
+              11.99026,
+              13.36234
+            ]
+          },
+          {
+            "key": "A:49:.",
+            "residue": 144,
+            "sequence": 49,
+            "position": [
+              22.35243,
+              17.00726,
+              14.43134
+            ]
+          },
+          {
+            "key": "A:50:.",
+            "residue": 145,
+            "sequence": 50,
+            "position": [
+              23.30043,
+              22.88926,
+              12.69934
+            ]
+          },
+          {
+            "key": "A:51:.",
+            "residue": 146,
+            "sequence": 51,
+            "position": [
+              21.61343,
+              27.63526,
+              9.72634
+            ]
+          },
+          {
+            "key": "A:52:.",
+            "residue": 147,
+            "sequence": 52,
+            "position": [
+              17.64043,
+              31.14926,
+              6.14334
+            ]
+          },
+          {
+            "key": "A:53:.",
+            "residue": 148,
+            "sequence": 53,
+            "position": [
+              11.51843,
+              31.92026,
+              4.39934
+            ]
+          },
+          {
+            "key": "A:54:.",
+            "residue": 149,
+            "sequence": 54,
+            "position": [
+              5.94343,
+              30.25026,
+              6.26034
+            ]
+          },
+          {
+            "key": "A:55:.",
+            "residue": 150,
+            "sequence": 55,
+            "position": [
+              2.12943,
+              29.13926,
+              11.26934
+            ]
+          },
+          {
+            "key": "A:56:.",
+            "residue": 151,
+            "sequence": 56,
+            "position": [
+              3.11143,
+              31.00026,
+              17.71234
+            ]
+          },
+          {
+            "key": "A:57:.",
+            "residue": 152,
+            "sequence": 57,
+            "position": [
+              6.12743,
+              26.25826,
+              19.71634
+            ]
+          },
+          {
+            "key": "A:58:.",
+            "residue": 153,
+            "sequence": 58,
+            "position": [
+              6.46843,
+              20.12726,
+              19.33534
+            ]
+          },
+          {
+            "key": "A:59:.",
+            "residue": 154,
+            "sequence": 59,
+            "position": [
+              5.85143,
+              17.56126,
+              14.34934
+            ]
+          },
+          {
+            "key": "A:60:.",
+            "residue": 155,
+            "sequence": 60,
+            "position": [
+              5.72543,
+              18.69426,
+              8.60434
+            ]
+          },
+          {
+            "key": "A:61:.",
+            "residue": 156,
+            "sequence": 61,
+            "position": [
+              8.21443,
+              20.52126,
+              2.92134
+            ]
+          },
+          {
+            "key": "A:62:.",
+            "residue": 157,
+            "sequence": 62,
+            "position": [
+              13.00243,
+              22.27426,
+              -0.42566
+            ]
+          },
+          {
+            "key": "A:63:.",
+            "residue": 158,
+            "sequence": 63,
+            "position": [
+              18.98343,
+              22.66926,
+              -1.50466
+            ]
+          },
+          {
+            "key": "A:64:.",
+            "residue": 159,
+            "sequence": 64,
+            "position": [
+              24.38043,
+              21.40826,
+              -0.03166
+            ]
+          },
+          {
+            "key": "A:65:.",
+            "residue": 160,
+            "sequence": 65,
+            "position": [
+              28.30443,
+              17.75226,
+              3.58034
+            ]
+          },
+          {
+            "key": "A:66:.",
+            "residue": 161,
+            "sequence": 66,
+            "position": [
+              28.82743,
+              12.52126,
+              6.20634
+            ]
+          },
+          {
+            "key": "A:67:.",
+            "residue": 162,
+            "sequence": 67,
+            "position": [
+              25.67043,
+              7.47726,
+              7.63734
+            ]
+          },
+          {
+            "key": "A:68:.",
+            "residue": 163,
+            "sequence": 68,
+            "position": [
+              22.18643,
+              3.32726,
+              5.47134
+            ]
+          },
+          {
+            "key": "A:69:.",
+            "residue": 164,
+            "sequence": 69,
+            "position": [
+              19.78943,
+              -0.14374,
+              1.05334
+            ]
+          },
+          {
+            "key": "A:70:.",
+            "residue": 165,
+            "sequence": 70,
+            "position": [
+              22.42243,
+              -4.30474,
+              -2.62066
+            ]
+          },
+          {
+            "key": "A:71:.",
+            "residue": 166,
+            "sequence": 71,
+            "position": [
+              23.45243,
+              -10.71974,
+              -1.77966
+            ]
+          },
+          {
+            "key": "A:72:.",
+            "residue": 167,
+            "sequence": 72,
+            "position": [
+              17.85443,
+              -11.21474,
+              -0.35266
+            ]
+          },
+          {
+            "key": "A:73:.",
+            "residue": 168,
+            "sequence": 73,
+            "position": [
+              13.51043,
+              -11.22674,
+              -2.31466
+            ]
+          },
+          {
+            "key": "A:74:.",
+            "residue": 169,
+            "sequence": 74,
+            "position": [
+              9.54543,
+              -12.33674,
+              0.30934
+            ]
+          },
+          {
+            "key": "A:75:.",
+            "residue": 170,
+            "sequence": 75,
+            "position": [
+              10.53643,
+              -7.47374,
+              4.26834
+            ]
+          },
+          {
+            "key": "A:76:.",
+            "residue": 171,
+            "sequence": 76,
+            "position": [
+              15.50143,
+              -6.09174,
+              7.39634
+            ]
+          },
+          {
+            "key": "A:77:.",
+            "residue": 172,
+            "sequence": 77,
+            "position": [
+              17.26443,
+              -4.47874,
+              12.92034
+            ]
+          },
+          {
+            "key": "A:78:.",
+            "residue": 173,
+            "sequence": 78,
+            "position": [
+              22.52343,
+              -6.80174,
+              15.30934
+            ]
+          },
+          {
+            "key": "A:79:.",
+            "residue": 174,
+            "sequence": 79,
+            "position": [
+              27.74843,
+              -9.25774,
+              12.84134
+            ]
+          },
+          {
+            "key": "A:80:.",
+            "residue": 175,
+            "sequence": 80,
+            "position": [
+              31.79743,
+              -8.49174,
+              8.07234
+            ]
+          },
+          {
+            "key": "A:81:.",
+            "residue": 176,
+            "sequence": 81,
+            "position": [
+              31.73443,
+              -5.05874,
+              2.92234
+            ]
+          },
+          {
+            "key": "A:82:.",
+            "residue": 177,
+            "sequence": 82,
+            "position": [
+              30.53643,
+              0.14826,
+              0.40134
+            ]
+          },
+          {
+            "key": "A:83:.",
+            "residue": 178,
+            "sequence": 83,
+            "position": [
+              33.48043,
+              3.12726,
+              -3.36366
+            ]
+          },
+          {
+            "key": "A:84:.",
+            "residue": 179,
+            "sequence": 84,
+            "position": [
+              36.27243,
+              0.63926,
+              -6.80566
+            ]
+          },
+          {
+            "key": "A:85:.",
+            "residue": 180,
+            "sequence": 85,
+            "position": [
+              31.18243,
+              -1.79474,
+              -2.96766
+            ]
+          },
+          {
+            "key": "A:86:.",
+            "residue": 181,
+            "sequence": 86,
+            "position": [
+              25.23143,
+              -2.27574,
+              -4.81966
+            ]
+          },
+          {
+            "key": "A:87:.",
+            "residue": 182,
+            "sequence": 87,
+            "position": [
+              19.85343,
+              -0.70574,
+              -7.53966
+            ]
+          },
+          {
+            "key": "A:88:.",
+            "residue": 183,
+            "sequence": 88,
+            "position": [
+              14.02343,
+              -2.66774,
+              -9.82966
+            ]
+          },
+          {
+            "key": "A:89:.",
+            "residue": 184,
+            "sequence": 89,
+            "position": [
+              8.91743,
+              0.54826,
+              -9.64466
+            ]
+          },
+          {
+            "key": "A:90:.",
+            "residue": 185,
+            "sequence": 90,
+            "position": [
+              11.03043,
+              5.04426,
+              -8.48466
+            ]
+          },
+          {
+            "key": "A:91:.",
+            "residue": 186,
+            "sequence": 91,
+            "position": [
+              17.35943,
+              5.90426,
+              -9.15166
+            ]
+          },
+          {
+            "key": "A:92:.",
+            "residue": 187,
+            "sequence": 92,
+            "position": [
+              18.14043,
+              2.73726,
+              -15.51866
+            ]
+          },
+          {
+            "key": "A:93:.",
+            "residue": 188,
+            "sequence": 93,
+            "position": [
+              17.85843,
+              -2.76974,
+              -14.25866
+            ]
+          },
+          {
+            "key": "A:94:.",
+            "residue": 189,
+            "sequence": 94,
+            "position": [
+              18.01043,
+              -1.93274,
+              -19.56966
+            ]
+          },
+          {
+            "key": "A:95:.",
+            "residue": 190,
+            "sequence": 95,
+            "position": [
+              21.74543,
+              -1.83674,
+              -24.57766
+            ]
+          },
+          {
+            "key": "A:96:.",
+            "residue": 191,
+            "sequence": 96,
+            "position": [
+              25.46543,
+              -5.64574,
+              -27.52966
+            ]
+          },
+          {
+            "key": "A:97:.",
+            "residue": 192,
+            "sequence": 97,
+            "position": [
+              30.27943,
+              -9.68074,
+              -28.12966
+            ]
+          },
+          {
+            "key": "A:98:.",
+            "residue": 193,
+            "sequence": 98,
+            "position": [
+              32.05043,
+              -15.26274,
+              -26.19266
+            ]
+          },
+          {
+            "key": "A:99:.",
+            "residue": 194,
+            "sequence": 99,
+            "position": [
+              30.04343,
+              -20.94374,
+              -24.60166
+            ]
+          },
+          {
+            "key": "A:100:.",
+            "residue": 195,
+            "sequence": 100,
+            "position": [
+              25.31843,
+              -23.87074,
+              -22.28266
+            ]
+          },
+          {
+            "key": "A:101:.",
+            "residue": 196,
+            "sequence": 101,
+            "position": [
+              19.61743,
+              -26.40974,
+              -21.80666
+            ]
+          },
+          {
+            "key": "A:102:.",
+            "residue": 197,
+            "sequence": 102,
+            "position": [
+              13.69243,
+              -27.97874,
+              -23.78366
+            ]
+          },
+          {
+            "key": "A:103:.",
+            "residue": 198,
+            "sequence": 103,
+            "position": [
+              8.92943,
+              -31.00374,
+              -26.35766
+            ]
+          },
+          {
+            "key": "A:104:.",
+            "residue": 199,
+            "sequence": 104,
+            "position": [
+              4.18543,
+              -33.77474,
+              -24.41566
+            ]
+          },
+          {
+            "key": "A:105:.",
+            "residue": 200,
+            "sequence": 105,
+            "position": [
+              7.20343,
+              -29.01774,
+              -22.72466
+            ]
+          },
+          {
+            "key": "A:106:.",
+            "residue": 201,
+            "sequence": 106,
+            "position": [
+              11.04243,
+              -23.71374,
+              -22.38866
+            ]
+          },
+          {
+            "key": "A:107:.",
+            "residue": 202,
+            "sequence": 107,
+            "position": [
+              10.94243,
+              -17.94474,
+              -23.65966
+            ]
+          },
+          {
+            "key": "A:108:.",
+            "residue": 203,
+            "sequence": 108,
+            "position": [
+              7.40343,
+              -12.34474,
+              -23.97066
+            ]
+          },
+          {
+            "key": "A:109:.",
+            "residue": 204,
+            "sequence": 109,
+            "position": [
+              1.89343,
+              -10.14774,
+              -23.90466
+            ]
+          },
+          {
+            "key": "A:110:.",
+            "residue": 205,
+            "sequence": 110,
+            "position": [
+              -3.75357,
+              -10.20874,
+              -21.94766
+            ]
+          },
+          {
+            "key": "A:111:.",
+            "residue": 206,
+            "sequence": 111,
+            "position": [
+              -6.21657,
+              -12.75174,
+              -17.20866
+            ]
+          },
+          {
+            "key": "A:112:.",
+            "residue": 207,
+            "sequence": 112,
+            "position": [
+              -8.56157,
+              -15.03774,
+              -12.28766
+            ]
+          },
+          {
+            "key": "A:113:.",
+            "residue": 208,
+            "sequence": 113,
+            "position": [
+              -6.33157,
+              -17.49574,
+              -7.83766
+            ]
+          },
+          {
+            "key": "A:114:.",
+            "residue": 209,
+            "sequence": 114,
+            "position": [
+              -1.46657,
+              -16.42974,
+              -3.68466
+            ]
+          },
+          {
+            "key": "A:115:.",
+            "residue": 210,
+            "sequence": 115,
+            "position": [
+              -1.92557,
+              -14.64174,
+              1.67134
+            ]
+          },
+          {
+            "key": "A:116:.",
+            "residue": 211,
+            "sequence": 116,
+            "position": [
+              3.37243,
+              -12.45774,
+              -0.48666
+            ]
+          },
+          {
+            "key": "A:117:.",
+            "residue": 212,
+            "sequence": 117,
+            "position": [
+              5.82643,
+              -7.44474,
+              -0.95166
+            ]
+          },
+          {
+            "key": "A:118:.",
+            "residue": 213,
+            "sequence": 118,
+            "position": [
+              7.85243,
+              -2.00074,
+              -2.38166
+            ]
+          },
+          {
+            "key": "A:119:.",
+            "residue": 214,
+            "sequence": 119,
+            "position": [
+              5.81643,
+              3.76226,
+              -1.98466
+            ]
+          },
+          {
+            "key": "A:120:.",
+            "residue": 215,
+            "sequence": 120,
+            "position": [
+              2.67243,
+              9.15426,
+              -1.38466
+            ]
+          },
+          {
+            "key": "A:121:.",
+            "residue": 216,
+            "sequence": 121,
+            "position": [
+              -2.64057,
+              10.49326,
+              0.60934
+            ]
+          },
+          {
+            "key": "A:122:.",
+            "residue": 217,
+            "sequence": 122,
+            "position": [
+              -7.96857,
+              10.89826,
+              3.47734
+            ]
+          },
+          {
+            "key": "A:123:.",
+            "residue": 218,
+            "sequence": 123,
+            "position": [
+              -12.99957,
+              9.35326,
+              7.09034
+            ]
+          },
+          {
+            "key": "A:124:.",
+            "residue": 219,
+            "sequence": 124,
+            "position": [
+              -13.68557,
+              8.87526,
+              13.10134
+            ]
+          },
+          {
+            "key": "A:125:.",
+            "residue": 220,
+            "sequence": 125,
+            "position": [
+              -10.84657,
+              5.67226,
+              17.94234
+            ]
+          },
+          {
+            "key": "A:126:.",
+            "residue": 221,
+            "sequence": 126,
+            "position": [
+              -6.16657,
+              6.45126,
+              21.28234
+            ]
+          },
+          {
+            "key": "A:127:.",
+            "residue": 222,
+            "sequence": 127,
+            "position": [
+              -1.34357,
+              9.13126,
+              22.76034
+            ]
+          },
+          {
+            "key": "A:128:.",
+            "residue": 223,
+            "sequence": 128,
+            "position": [
+              2.26743,
+              14.43826,
+              22.03834
+            ]
+          },
+          {
+            "key": "A:129:.",
+            "residue": 224,
+            "sequence": 129,
+            "position": [
+              1.96843,
+              20.60726,
+              21.78034
+            ]
+          },
+          {
+            "key": "A:130:.",
+            "residue": 225,
+            "sequence": 130,
+            "position": [
+              -1.27057,
+              25.49626,
+              22.36734
+            ]
+          },
+          {
+            "key": "A:131:.",
+            "residue": 226,
+            "sequence": 131,
+            "position": [
+              -2.70257,
+              30.96226,
+              20.24134
+            ]
+          },
+          {
+            "key": "A:132:.",
+            "residue": 227,
+            "sequence": 132,
+            "position": [
+              -8.12957,
+              32.76726,
+              18.35534
+            ]
+          },
+          {
+            "key": "A:133:.",
+            "residue": 228,
+            "sequence": 133,
+            "position": [
+              -12.62957,
+              30.07826,
+              21.70534
+            ]
+          },
+          {
+            "key": "A:134:.",
+            "residue": 229,
+            "sequence": 134,
+            "position": [
+              -17.99057,
+              29.05826,
+              25.12934
+            ]
+          },
+          {
+            "key": "A:135:.",
+            "residue": 230,
+            "sequence": 135,
+            "position": [
+              -18.76957,
+              28.34126,
+              30.66234
+            ]
+          },
+          {
+            "key": "A:136:.",
+            "residue": 231,
+            "sequence": 136,
+            "position": [
+              -17.10657,
+              28.09926,
+              36.66534
+            ]
+          },
+          {
+            "key": "A:137:.",
+            "residue": 232,
+            "sequence": 137,
+            "position": [
+              -13.73457,
+              30.20126,
+              40.62934
+            ]
+          },
+          {
+            "key": "A:138:.",
+            "residue": 233,
+            "sequence": 138,
+            "position": [
+              -11.54357,
+              35.32126,
+              43.89434
+            ]
+          },
+          {
+            "key": "A:139:.",
+            "residue": 234,
+            "sequence": 139,
+            "position": [
+              -9.62457,
+              40.54326,
+              42.86834
+            ]
+          },
+          {
+            "key": "A:140:.",
+            "residue": 235,
+            "sequence": 140,
+            "position": [
+              -9.52957,
+              45.59726,
+              38.89834
+            ]
+          },
+          {
+            "key": "A:141:.",
+            "residue": 236,
+            "sequence": 141,
+            "position": [
+              -14.87357,
+              48.46826,
+              39.22634
+            ]
+          },
+          {
+            "key": "A:142:.",
+            "residue": 237,
+            "sequence": 142,
+            "position": [
+              -16.02157,
+              45.85526,
+              33.81834
+            ]
+          },
+          {
+            "key": "A:143:.",
+            "residue": 238,
+            "sequence": 143,
+            "position": [
+              -14.54757,
+              45.62826,
+              27.36234
+            ]
+          },
+          {
+            "key": "A:144:.",
+            "residue": 240,
+            "sequence": 144,
+            "position": [
+              -8.67357,
+              43.38626,
+              27.41834
+            ]
+          },
+          {
+            "key": "A:145:.",
+            "residue": 241,
+            "sequence": 145,
+            "position": [
+              -5.14357,
+              41.25926,
+              31.33034
+            ]
+          },
+          {
+            "key": "A:146:.",
+            "residue": 242,
+            "sequence": 146,
+            "position": [
+              -2.47057,
+              36.36626,
+              33.43034
+            ]
+          },
+          {
+            "key": "A:147:.",
+            "residue": 243,
+            "sequence": 147,
+            "position": [
+              -2.77657,
+              31.17326,
+              35.32634
+            ]
+          },
+          {
+            "key": "A:148:.",
+            "residue": 244,
+            "sequence": 148,
+            "position": [
+              -4.98257,
+              25.79726,
+              35.31834
+            ]
+          },
+          {
+            "key": "A:149:.",
+            "residue": 245,
+            "sequence": 149,
+            "position": [
+              -8.20457,
+              21.60126,
+              33.19634
+            ]
+          },
+          {
+            "key": "A:150:.",
+            "residue": 246,
+            "sequence": 150,
+            "position": [
+              -10.50257,
+              18.16626,
+              29.27534
+            ]
+          },
+          {
+            "key": "A:151:.",
+            "residue": 247,
+            "sequence": 151,
+            "position": [
+              -12.09657,
+              19.47326,
+              23.39334
+            ]
+          },
+          {
+            "key": "A:152:.",
+            "residue": 248,
+            "sequence": 152,
+            "position": [
+              -10.25357,
+              18.87826,
+              16.99534
+            ]
+          },
+          {
+            "key": "A:153:.",
+            "residue": 249,
+            "sequence": 153,
+            "position": [
+              -10.91857,
+              20.98526,
+              10.90534
+            ]
+          },
+          {
+            "key": "A:154:.",
+            "residue": 250,
+            "sequence": 154,
+            "position": [
+              -4.54357,
+              22.47726,
+              11.17834
+            ]
+          },
+          {
+            "key": "A:155:.",
+            "residue": 251,
+            "sequence": 155,
+            "position": [
+              -0.35557,
+              18.20926,
+              10.95434
+            ]
+          },
+          {
+            "key": "A:156:.",
+            "residue": 252,
+            "sequence": 156,
+            "position": [
+              3.40843,
+              13.50426,
+              12.20834
+            ]
+          },
+          {
+            "key": "A:157:.",
+            "residue": 253,
+            "sequence": 157,
+            "position": [
+              3.23543,
+              7.77526,
+              12.57934
+            ]
+          },
+          {
+            "key": "A:158:.",
+            "residue": 254,
+            "sequence": 158,
+            "position": [
+              -0.26057,
+              3.67526,
+              12.18234
+            ]
+          },
+          {
+            "key": "A:159:.",
+            "residue": 255,
+            "sequence": 159,
+            "position": [
+              -2.65057,
+              0.12426,
+              9.81934
+            ]
+          },
+          {
+            "key": "A:160:.",
+            "residue": 256,
+            "sequence": 160,
+            "position": [
+              -5.47157,
+              -3.34874,
+              8.40834
+            ]
+          },
+          {
+            "key": "A:161:.",
+            "residue": 257,
+            "sequence": 161,
+            "position": [
+              -9.38257,
+              -4.04774,
+              4.64034
+            ]
+          },
+          {
+            "key": "A:162:.",
+            "residue": 258,
+            "sequence": 162,
+            "position": [
+              -10.77657,
+              -1.34974,
+              0.26034
+            ]
+          },
+          {
+            "key": "A:163:.",
+            "residue": 259,
+            "sequence": 163,
+            "position": [
+              -8.98457,
+              0.02926,
+              -5.72966
+            ]
+          },
+          {
+            "key": "A:164:.",
+            "residue": 260,
+            "sequence": 164,
+            "position": [
+              -8.26357,
+              -3.99574,
+              -9.56966
+            ]
+          },
+          {
+            "key": "A:165:.",
+            "residue": 261,
+            "sequence": 165,
+            "position": [
+              -9.91057,
+              -6.34674,
+              -15.55366
+            ]
+          },
+          {
+            "key": "A:166:.",
+            "residue": 262,
+            "sequence": 166,
+            "position": [
+              -11.63757,
+              0.34726,
+              -14.63966
+            ]
+          },
+          {
+            "key": "A:167:.",
+            "residue": 263,
+            "sequence": 167,
+            "position": [
+              -15.46957,
+              5.18126,
+              -12.59466
+            ]
+          },
+          {
+            "key": "A:168:.",
+            "residue": 264,
+            "sequence": 168,
+            "position": [
+              -17.14557,
+              9.04826,
+              -8.61766
+            ]
+          },
+          {
+            "key": "A:169:.",
+            "residue": 265,
+            "sequence": 169,
+            "position": [
+              -22.10557,
+              8.60726,
+              -5.69266
+            ]
+          },
+          {
+            "key": "A:170:.",
+            "residue": 266,
+            "sequence": 170,
+            "position": [
+              -25.63857,
+              7.06426,
+              -1.56866
+            ]
+          },
+          {
+            "key": "A:171:.",
+            "residue": 267,
+            "sequence": 171,
+            "position": [
+              -26.68457,
+              3.63626,
+              3.11434
+            ]
+          },
+          {
+            "key": "A:172:.",
+            "residue": 268,
+            "sequence": 172,
+            "position": [
+              -23.95557,
+              -0.29574,
+              6.54434
+            ]
+          },
+          {
+            "key": "A:173:.",
+            "residue": 269,
+            "sequence": 173,
+            "position": [
+              -21.38457,
+              -6.30674,
+              6.98634
+            ]
+          },
+          {
+            "key": "A:174:.",
+            "residue": 270,
+            "sequence": 174,
+            "position": [
+              -16.78057,
+              -6.95874,
+              6.95934
+            ]
+          },
+          {
+            "key": "A:175:.",
+            "residue": 271,
+            "sequence": 175,
+            "position": [
+              -11.70057,
+              -6.26274,
+              7.10434
+            ]
+          },
+          {
+            "key": "A:176:.",
+            "residue": 272,
+            "sequence": 176,
+            "position": [
+              -10.20957,
+              -2.64174,
+              11.53634
+            ]
+          },
+          {
+            "key": "A:177:.",
+            "residue": 273,
+            "sequence": 177,
+            "position": [
+              -11.25757,
+              2.00926,
+              15.54034
+            ]
+          },
+          {
+            "key": "A:178:.",
+            "residue": 274,
+            "sequence": 178,
+            "position": [
+              -12.23757,
+              1.23726,
+              21.20834
+            ]
+          },
+          {
+            "key": "A:179:.",
+            "residue": 275,
+            "sequence": 179,
+            "position": [
+              -16.68957,
+              0.83026,
+              25.55334
+            ]
+          },
+          {
+            "key": "A:180:.",
+            "residue": 276,
+            "sequence": 180,
+            "position": [
+              -19.99057,
+              -2.63174,
+              28.28934
+            ]
+          },
+          {
+            "key": "A:181:.",
+            "residue": 277,
+            "sequence": 181,
+            "position": [
+              -20.50657,
+              -7.52574,
+              27.91134
+            ]
+          },
+          {
+            "key": "A:182:.",
+            "residue": 278,
+            "sequence": 182,
+            "position": [
+              -19.75057,
+              -12.91574,
+              29.74934
+            ]
+          },
+          {
+            "key": "A:183:.",
+            "residue": 279,
+            "sequence": 183,
+            "position": [
+              -17.58057,
+              -17.26174,
+              25.97934
+            ]
+          },
+          {
+            "key": "A:184:.",
+            "residue": 280,
+            "sequence": 184,
+            "position": [
+              -13.51457,
+              -20.80074,
+              26.28734
+            ]
+          },
+          {
+            "key": "A:185:.",
+            "residue": 281,
+            "sequence": 185,
+            "position": [
+              -8.07957,
+              -20.33974,
+              24.57734
+            ]
+          },
+          {
+            "key": "A:186:.",
+            "residue": 282,
+            "sequence": 186,
+            "position": [
+              -2.73157,
+              -19.59774,
+              25.71934
+            ]
+          },
+          {
+            "key": "A:187:.",
+            "residue": 283,
+            "sequence": 187,
+            "position": [
+              1.71643,
+              -17.22574,
+              27.89134
+            ]
+          },
+          {
+            "key": "A:188:.",
+            "residue": 284,
+            "sequence": 188,
+            "position": [
+              4.65543,
+              -14.31574,
+              31.94934
+            ]
+          },
+          {
+            "key": "A:189:.",
+            "residue": 285,
+            "sequence": 189,
+            "position": [
+              2.96343,
+              -14.77474,
+              35.75434
+            ]
+          },
+          {
+            "key": "A:190:.",
+            "residue": 286,
+            "sequence": 190,
+            "position": [
+              1.88143,
+              -13.57674,
+              41.16134
+            ]
+          },
+          {
+            "key": "A:191:.",
+            "residue": 287,
+            "sequence": 191,
+            "position": [
+              2.06443,
+              -19.30174,
+              41.79734
+            ]
+          },
+          {
+            "key": "A:192:.",
+            "residue": 288,
+            "sequence": 192,
+            "position": [
+              1.34043,
+              -25.07074,
+              40.71834
+            ]
+          },
+          {
+            "key": "A:193:.",
+            "residue": 289,
+            "sequence": 193,
+            "position": [
+              -4.96557,
+              -26.68074,
+              38.08434
+            ]
+          },
+          {
+            "key": "A:194:.",
+            "residue": 290,
+            "sequence": 194,
+            "position": [
+              -8.99257,
+              -24.01674,
+              37.03634
+            ]
+          },
+          {
+            "key": "A:195:.",
+            "residue": 291,
+            "sequence": 195,
+            "position": [
+              -12.99057,
+              -21.84374,
+              36.31234
+            ]
+          },
+          {
+            "key": "A:196:.",
+            "residue": 292,
+            "sequence": 196,
+            "position": [
+              -12.85157,
+              -16.66274,
+              41.33734
+            ]
+          },
+          {
+            "key": "A:197:.",
+            "residue": 293,
+            "sequence": 197,
+            "position": [
+              -11.20157,
+              -10.68774,
+              40.07034
+            ]
+          },
+          {
+            "key": "A:198:.",
+            "residue": 294,
+            "sequence": 198,
+            "position": [
+              -7.98457,
+              -6.86574,
+              37.47734
+            ]
+          },
+          {
+            "key": "A:199:.",
+            "residue": 295,
+            "sequence": 199,
+            "position": [
+              -4.13857,
+              -5.10774,
+              32.80434
+            ]
+          },
+          {
+            "key": "A:200:.",
+            "residue": 296,
+            "sequence": 200,
+            "position": [
+              -2.27957,
+              -4.91274,
+              26.91434
+            ]
+          },
+          {
+            "key": "A:201:.",
+            "residue": 297,
+            "sequence": 201,
+            "position": [
+              -2.00357,
+              -8.22574,
+              21.54434
+            ]
+          },
+          {
+            "key": "A:202:.",
+            "residue": 298,
+            "sequence": 202,
+            "position": [
+              -6.09857,
+              -11.13074,
+              17.60834
+            ]
+          },
+          {
+            "key": "A:203:.",
+            "residue": 299,
+            "sequence": 203,
+            "position": [
+              -8.16957,
+              -13.30074,
+              13.54334
+            ]
+          },
+          {
+            "key": "A:204:.",
+            "residue": 300,
+            "sequence": 204,
+            "position": [
+              -10.08857,
+              -16.22174,
+              9.57534
+            ]
+          },
+          {
+            "key": "A:205:.",
+            "residue": 301,
+            "sequence": 205,
+            "position": [
+              -12.82757,
+              -19.34074,
+              5.91334
+            ]
+          },
+          {
+            "key": "A:206:.",
+            "residue": 302,
+            "sequence": 206,
+            "position": [
+              -16.76357,
+              -19.04874,
+              2.09134
+            ]
+          },
+          {
+            "key": "A:207:.",
+            "residue": 303,
+            "sequence": 207,
+            "position": [
+              -16.75057,
+              -15.53474,
+              -0.45766
+            ]
+          },
+          {
+            "key": "A:208:.",
+            "residue": 304,
+            "sequence": 208,
+            "position": [
+              -12.82257,
+              -11.11474,
+              -1.91066
+            ]
+          },
+          {
+            "key": "A:209:.",
+            "residue": 305,
+            "sequence": 209,
+            "position": [
+              -10.95957,
+              -9.39574,
+              -7.34966
+            ]
+          },
+          {
+            "key": "A:210:.",
+            "residue": 306,
+            "sequence": 210,
+            "position": [
+              -13.51057,
+              -8.42674,
+              -4.76866
+            ]
+          },
+          {
+            "key": "A:211:.",
+            "residue": 307,
+            "sequence": 211,
+            "position": [
+              -18.94857,
+              -8.84674,
+              -2.75666
+            ]
+          },
+          {
+            "key": "A:212:.",
+            "residue": 308,
+            "sequence": 212,
+            "position": [
+              -24.20757,
+              -8.66374,
+              -3.68166
+            ]
+          },
+          {
+            "key": "A:213:.",
+            "residue": 309,
+            "sequence": 213,
+            "position": [
+              -29.24457,
+              -7.14874,
+              -5.78266
+            ]
+          },
+          {
+            "key": "A:214:.",
+            "residue": 310,
+            "sequence": 214,
+            "position": [
+              -30.66157,
+              -1.50974,
+              -7.79566
+            ]
+          },
+          {
+            "key": "A:215:.",
+            "residue": 311,
+            "sequence": 215,
+            "position": [
+              -30.41357,
+              2.17626,
+              -12.64766
+            ]
+          },
+          {
+            "key": "A:216:.",
+            "residue": 312,
+            "sequence": 216,
+            "position": [
+              -25.91457,
+              2.84726,
+              -17.25066
+            ]
+          },
+          {
+            "key": "A:217:.",
+            "residue": 313,
+            "sequence": 217,
+            "position": [
+              -20.29157,
+              0.47926,
+              -19.32966
+            ]
+          },
+          {
+            "key": "A:218:.",
+            "residue": 314,
+            "sequence": 218,
+            "position": [
+              -17.05757,
+              -3.22674,
+              -22.34666
+            ]
+          },
+          {
+            "key": "A:219:.",
+            "residue": 315,
+            "sequence": 219,
+            "position": [
+              -14.74557,
+              -7.47674,
+              -24.64366
+            ]
+          },
+          {
+            "key": "A:220:.",
+            "residue": 316,
+            "sequence": 220,
+            "position": [
+              -14.08557,
+              -8.81774,
+              -31.04066
+            ]
+          },
+          {
+            "key": "A:221:.",
+            "residue": 317,
+            "sequence": 221,
+            "position": [
+              -12.02557,
+              -6.62674,
+              -36.31166
+            ]
+          },
+          {
+            "key": "A:222:.",
+            "residue": 318,
+            "sequence": 222,
+            "position": [
+              -10.09157,
+              -1.31074,
+              -37.81666
+            ]
+          },
+          {
+            "key": "A:223:.",
+            "residue": 319,
+            "sequence": 223,
+            "position": [
+              -5.17057,
+              3.28126,
+              -37.10366
+            ]
+          },
+          {
+            "key": "A:224:.",
+            "residue": 320,
+            "sequence": 224,
+            "position": [
+              0.33543,
+              6.10726,
+              -34.43766
+            ]
+          },
+          {
+            "key": "A:225:.",
+            "residue": 321,
+            "sequence": 225,
+            "position": [
+              4.81043,
+              6.06526,
+              -29.67766
+            ]
+          },
+          {
+            "key": "A:226:.",
+            "residue": 322,
+            "sequence": 226,
+            "position": [
+              8.03343,
+              2.17226,
+              -25.75266
+            ]
+          },
+          {
+            "key": "A:227:.",
+            "residue": 323,
+            "sequence": 227,
+            "position": [
+              9.51943,
+              -3.74474,
+              -27.47866
+            ]
+          },
+          {
+            "key": "A:228:.",
+            "residue": 324,
+            "sequence": 228,
+            "position": [
+              9.80843,
+              -5.80674,
+              -33.14366
+            ]
+          },
+          {
+            "key": "A:229:.",
+            "residue": 325,
+            "sequence": 229,
+            "position": [
+              4.93943,
+              -9.04474,
+              -35.76466
+            ]
+          },
+          {
+            "key": "A:230:.",
+            "residue": 326,
+            "sequence": 230,
+            "position": [
+              0.74943,
+              -12.80974,
+              -32.17066
+            ]
+          },
+          {
+            "key": "A:231:.",
+            "residue": 327,
+            "sequence": 231,
+            "position": [
+              -1.66457,
+              -9.53474,
+              -27.44866
+            ]
+          },
+          {
+            "key": "A:232:.",
+            "residue": 328,
+            "sequence": 232,
+            "position": [
+              -2.04657,
+              -4.96774,
+              -22.64866
+            ]
+          },
+          {
+            "key": "A:233:.",
+            "residue": 329,
+            "sequence": 233,
+            "position": [
+              -2.39657,
+              1.49726,
+              -20.18166
+            ]
+          },
+          {
+            "key": "A:234:.",
+            "residue": 330,
+            "sequence": 234,
+            "position": [
+              -6.66257,
+              6.19626,
+              -22.24566
+            ]
+          },
+          {
+            "key": "A:235:.",
+            "residue": 331,
+            "sequence": 235,
+            "position": [
+              -10.93057,
+              8.88726,
+              -26.70066
+            ]
+          },
+          {
+            "key": "A:236:.",
+            "residue": 403,
+            "sequence": 236,
+            "position": [
+              -14.45457,
+              9.27326,
+              -32.41466
+            ]
+          },
+          {
+            "key": "A:237:.",
+            "residue": 404,
+            "sequence": 237,
+            "position": [
+              -18.77557,
+              6.12426,
+              -35.98066
+            ]
+          },
+          {
+            "key": "A:238:.",
+            "residue": 405,
+            "sequence": 238,
+            "position": [
+              -23.20057,
+              1.66726,
+              -36.49466
+            ]
+          },
+          {
+            "key": "A:239:.",
+            "residue": 406,
+            "sequence": 239,
+            "position": [
+              -26.32357,
+              -3.94474,
+              -36.21066
+            ]
+          },
+          {
+            "key": "A:240:.",
+            "residue": 407,
+            "sequence": 240,
+            "position": [
+              -28.21757,
+              -6.33874,
+              -31.73766
+            ]
+          },
+          {
+            "key": "A:241:.",
+            "residue": 408,
+            "sequence": 241,
+            "position": [
+              -31.44957,
+              -7.35574,
+              -27.73966
+            ]
+          },
+          {
+            "key": "A:242:.",
+            "residue": 409,
+            "sequence": 242,
+            "position": [
+              -31.22157,
+              -10.36674,
+              -23.17566
+            ]
+          },
+          {
+            "key": "A:243:.",
+            "residue": 410,
+            "sequence": 243,
+            "position": [
+              -30.36857,
+              -11.20074,
+              -18.23766
+            ]
+          },
+          {
+            "key": "A:244:.",
+            "residue": 411,
+            "sequence": 244,
+            "position": [
+              -26.93257,
+              -14.51874,
+              -17.24866
+            ]
+          },
+          {
+            "key": "A:245:.",
+            "residue": 412,
+            "sequence": 245,
+            "position": [
+              -21.46757,
+              -15.74974,
+              -15.23866
+            ]
+          },
+          {
+            "key": "A:246:.",
+            "residue": 413,
+            "sequence": 246,
+            "position": [
+              -17.14257,
+              -13.01074,
+              -13.62166
+            ]
+          },
+          {
+            "key": "A:247:.",
+            "residue": 414,
+            "sequence": 247,
+            "position": [
+              -16.03457,
+              -8.22274,
+              -12.31566
+            ]
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "authorId": "B",
+        "points": [
+          {
+            "key": "B:1:.",
+            "residue": 96,
+            "sequence": 1,
+            "position": [
+              -5.41216,
+              16.08253,
+              21.47905
+            ]
+          },
+          {
+            "key": "B:2:.",
+            "residue": 97,
+            "sequence": 2,
+            "position": [
+              -1.85916,
+              15.05053,
+              25.87605
+            ]
+          },
+          {
+            "key": "B:3:.",
+            "residue": 98,
+            "sequence": 3,
+            "position": [
+              -1.26916,
+              11.45153,
+              30.16705
+            ]
+          },
+          {
+            "key": "B:4:.",
+            "residue": 99,
+            "sequence": 4,
+            "position": [
+              0.19484,
+              6.75053,
+              32.79605
+            ]
+          },
+          {
+            "key": "B:5:.",
+            "residue": 100,
+            "sequence": 5,
+            "position": [
+              -0.49016,
+              0.34253,
+              33.11105
+            ]
+          },
+          {
+            "key": "B:6:.",
+            "residue": 101,
+            "sequence": 6,
+            "position": [
+              -0.88016,
+              -3.32747,
+              28.44405
+            ]
+          },
+          {
+            "key": "B:7:.",
+            "residue": 102,
+            "sequence": 7,
+            "position": [
+              1.72884,
+              -7.74847,
+              25.88905
+            ]
+          },
+          {
+            "key": "B:8:.",
+            "residue": 103,
+            "sequence": 8,
+            "position": [
+              3.16284,
+              -9.07347,
+              20.66905
+            ]
+          },
+          {
+            "key": "B:9:.",
+            "residue": 104,
+            "sequence": 9,
+            "position": [
+              6.97884,
+              -9.76247,
+              16.92605
+            ]
+          },
+          {
+            "key": "B:10:.",
+            "residue": 105,
+            "sequence": 10,
+            "position": [
+              7.14584,
+              -11.55647,
+              10.64305
+            ]
+          },
+          {
+            "key": "B:11:.",
+            "residue": 106,
+            "sequence": 11,
+            "position": [
+              8.14384,
+              -10.07547,
+              3.64005
+            ]
+          },
+          {
+            "key": "B:12:.",
+            "residue": 107,
+            "sequence": 12,
+            "position": [
+              11.48684,
+              -8.13547,
+              -1.16495
+            ]
+          },
+          {
+            "key": "B:13:.",
+            "residue": 108,
+            "sequence": 13,
+            "position": [
+              10.79384,
+              -7.24647,
+              -7.74495
+            ]
+          },
+          {
+            "key": "B:14:.",
+            "residue": 109,
+            "sequence": 14,
+            "position": [
+              8.97684,
+              -1.98747,
+              -10.63195
+            ]
+          },
+          {
+            "key": "B:15:.",
+            "residue": 110,
+            "sequence": 15,
+            "position": [
+              5.41184,
+              2.22053,
+              -13.09595
+            ]
+          },
+          {
+            "key": "B:16:.",
+            "residue": 111,
+            "sequence": 16,
+            "position": [
+              3.74284,
+              8.14453,
+              -13.70095
+            ]
+          },
+          {
+            "key": "B:17:.",
+            "residue": 112,
+            "sequence": 17,
+            "position": [
+              3.54784,
+              13.81553,
+              -12.27695
+            ]
+          },
+          {
+            "key": "B:18:.",
+            "residue": 113,
+            "sequence": 18,
+            "position": [
+              6.39284,
+              18.36053,
+              -9.39295
+            ]
+          },
+          {
+            "key": "B:19:.",
+            "residue": 114,
+            "sequence": 19,
+            "position": [
+              9.29684,
+              22.77153,
+              -6.87695
+            ]
+          },
+          {
+            "key": "B:20:.",
+            "residue": 115,
+            "sequence": 20,
+            "position": [
+              14.70284,
+              25.55953,
+              -5.47095
+            ]
+          },
+          {
+            "key": "B:21:.",
+            "residue": 116,
+            "sequence": 21,
+            "position": [
+              20.72184,
+              24.54553,
+              -6.38895
+            ]
+          },
+          {
+            "key": "B:22:.",
+            "residue": 117,
+            "sequence": 22,
+            "position": [
+              25.42184,
+              21.95653,
+              -9.44895
+            ]
+          },
+          {
+            "key": "B:23:.",
+            "residue": 118,
+            "sequence": 23,
+            "position": [
+              26.97384,
+              18.66353,
+              -13.93595
+            ]
+          },
+          {
+            "key": "B:24:.",
+            "residue": 119,
+            "sequence": 24,
+            "position": [
+              25.80784,
+              17.51353,
+              -20.33595
+            ]
+          },
+          {
+            "key": "B:25:.",
+            "residue": 120,
+            "sequence": 25,
+            "position": [
+              22.57584,
+              18.07653,
+              -25.23895
+            ]
+          },
+          {
+            "key": "B:26:.",
+            "residue": 121,
+            "sequence": 26,
+            "position": [
+              18.69584,
+              21.22553,
+              -28.78495
+            ]
+          },
+          {
+            "key": "B:27:.",
+            "residue": 122,
+            "sequence": 27,
+            "position": [
+              17.13284,
+              27.28253,
+              -31.31395
+            ]
+          },
+          {
+            "key": "B:28:.",
+            "residue": 123,
+            "sequence": 28,
+            "position": [
+              15.39084,
+              23.69053,
+              -34.13795
+            ]
+          },
+          {
+            "key": "B:29:.",
+            "residue": 124,
+            "sequence": 29,
+            "position": [
+              14.92384,
+              18.56453,
+              -32.50895
+            ]
+          },
+          {
+            "key": "B:30:.",
+            "residue": 125,
+            "sequence": 30,
+            "position": [
+              14.08784,
+              11.74053,
+              -31.16395
+            ]
+          },
+          {
+            "key": "B:31:.",
+            "residue": 126,
+            "sequence": 31,
+            "position": [
+              12.83384,
+              12.54353,
+              -25.57095
+            ]
+          },
+          {
+            "key": "B:32:.",
+            "residue": 127,
+            "sequence": 32,
+            "position": [
+              8.34084,
+              15.74353,
+              -22.61395
+            ]
+          },
+          {
+            "key": "B:33:.",
+            "residue": 128,
+            "sequence": 33,
+            "position": [
+              2.56984,
+              17.85953,
+              -23.43195
+            ]
+          },
+          {
+            "key": "B:34:.",
+            "residue": 129,
+            "sequence": 34,
+            "position": [
+              -2.59616,
+              17.34853,
+              -26.32795
+            ]
+          },
+          {
+            "key": "B:35:.",
+            "residue": 130,
+            "sequence": 35,
+            "position": [
+              -8.56216,
+              18.38353,
+              -28.07195
+            ]
+          },
+          {
+            "key": "B:36:.",
+            "residue": 131,
+            "sequence": 36,
+            "position": [
+              -7.54516,
+              15.39053,
+              -32.95595
+            ]
+          },
+          {
+            "key": "B:37:.",
+            "residue": 132,
+            "sequence": 37,
+            "position": [
+              -6.64416,
+              12.01953,
+              -38.46895
+            ]
+          },
+          {
+            "key": "B:38:.",
+            "residue": 133,
+            "sequence": 38,
+            "position": [
+              -4.98916,
+              6.86753,
+              -40.20895
+            ]
+          },
+          {
+            "key": "B:39:.",
+            "residue": 134,
+            "sequence": 39,
+            "position": [
+              -1.46716,
+              1.80253,
+              -39.73995
+            ]
+          },
+          {
+            "key": "B:40:.",
+            "residue": 135,
+            "sequence": 40,
+            "position": [
+              1.45784,
+              -2.72447,
+              -36.39395
+            ]
+          },
+          {
+            "key": "B:41:.",
+            "residue": 136,
+            "sequence": 41,
+            "position": [
+              1.63484,
+              -6.50247,
+              -31.92495
+            ]
+          },
+          {
+            "key": "B:42:.",
+            "residue": 137,
+            "sequence": 42,
+            "position": [
+              -0.93416,
+              -8.08847,
+              -26.22995
+            ]
+          },
+          {
+            "key": "B:43:.",
+            "residue": 138,
+            "sequence": 43,
+            "position": [
+              -5.61116,
+              -7.80047,
+              -22.29295
+            ]
+          },
+          {
+            "key": "B:44:.",
+            "residue": 139,
+            "sequence": 44,
+            "position": [
+              -5.88616,
+              -9.60747,
+              -17.53795
+            ]
+          },
+          {
+            "key": "B:45:.",
+            "residue": 140,
+            "sequence": 45,
+            "position": [
+              -6.06716,
+              -8.93547,
+              -11.40095
+            ]
+          },
+          {
+            "key": "B:46:.",
+            "residue": 141,
+            "sequence": 46,
+            "position": [
+              -11.24316,
+              -7.21147,
+              -7.39195
+            ]
+          },
+          {
+            "key": "B:47:.",
+            "residue": 142,
+            "sequence": 47,
+            "position": [
+              -17.46916,
+              -8.12247,
+              -6.78195
+            ]
+          },
+          {
+            "key": "B:48:.",
+            "residue": 143,
+            "sequence": 48,
+            "position": [
+              -22.02916,
+              -11.65747,
+              -8.11495
+            ]
+          },
+          {
+            "key": "B:49:.",
+            "residue": 144,
+            "sequence": 49,
+            "position": [
+              -24.86216,
+              -16.77447,
+              -10.71695
+            ]
+          },
+          {
+            "key": "B:50:.",
+            "residue": 145,
+            "sequence": 50,
+            "position": [
+              -23.70916,
+              -22.59747,
+              -12.85895
+            ]
+          },
+          {
+            "key": "B:51:.",
+            "residue": 146,
+            "sequence": 51,
+            "position": [
+              -20.23616,
+              -27.28647,
+              -13.70995
+            ]
+          },
+          {
+            "key": "B:52:.",
+            "residue": 147,
+            "sequence": 52,
+            "position": [
+              -14.85316,
+              -30.83547,
+              -12.26395
+            ]
+          },
+          {
+            "key": "B:53:.",
+            "residue": 148,
+            "sequence": 53,
+            "position": [
+              -10.35016,
+              -31.57647,
+              -7.97195
+            ]
+          },
+          {
+            "key": "B:54:.",
+            "residue": 149,
+            "sequence": 54,
+            "position": [
+              -8.27316,
+              -30.09847,
+              -2.35695
+            ]
+          },
+          {
+            "key": "B:55:.",
+            "residue": 150,
+            "sequence": 55,
+            "position": [
+              -10.37316,
+              -29.40647,
+              3.37105
+            ]
+          },
+          {
+            "key": "B:56:.",
+            "residue": 151,
+            "sequence": 56,
+            "position": [
+              -16.13216,
+              -31.62747,
+              5.92605
+            ]
+          },
+          {
+            "key": "B:57:.",
+            "residue": 152,
+            "sequence": 57,
+            "position": [
+              -19.43016,
+              -26.87547,
+              4.96805
+            ]
+          },
+          {
+            "key": "B:58:.",
+            "residue": 153,
+            "sequence": 58,
+            "position": [
+              -19.53316,
+              -20.87347,
+              5.58105
+            ]
+          },
+          {
+            "key": "B:59:.",
+            "residue": 154,
+            "sequence": 59,
+            "position": [
+              -15.44716,
+              -17.94247,
+              2.23205
+            ]
+          },
+          {
+            "key": "B:60:.",
+            "residue": 155,
+            "sequence": 60,
+            "position": [
+              -10.46616,
+              -18.67147,
+              -0.60895
+            ]
+          },
+          {
+            "key": "B:61:.",
+            "residue": 156,
+            "sequence": 61,
+            "position": [
+              -7.16016,
+              -20.52847,
+              -5.34695
+            ]
+          },
+          {
+            "key": "B:62:.",
+            "residue": 157,
+            "sequence": 62,
+            "position": [
+              -6.62316,
+              -21.80247,
+              -11.43795
+            ]
+          },
+          {
+            "key": "B:63:.",
+            "residue": 158,
+            "sequence": 63,
+            "position": [
+              -9.32616,
+              -21.73047,
+              -17.11895
+            ]
+          },
+          {
+            "key": "B:64:.",
+            "residue": 159,
+            "sequence": 64,
+            "position": [
+              -13.66716,
+              -20.04047,
+              -20.74795
+            ]
+          },
+          {
+            "key": "B:65:.",
+            "residue": 160,
+            "sequence": 65,
+            "position": [
+              -18.73016,
+              -16.51247,
+              -21.93195
+            ]
+          },
+          {
+            "key": "B:66:.",
+            "residue": 161,
+            "sequence": 66,
+            "position": [
+              -21.90016,
+              -11.85647,
+              -20.56095
+            ]
+          },
+          {
+            "key": "B:67:.",
+            "residue": 162,
+            "sequence": 67,
+            "position": [
+              -21.18516,
+              -6.97147,
+              -16.90795
+            ]
+          },
+          {
+            "key": "B:68:.",
+            "residue": 163,
+            "sequence": 68,
+            "position": [
+              -17.43916,
+              -2.90147,
+              -14.98895
+            ]
+          },
+          {
+            "key": "B:69:.",
+            "residue": 164,
+            "sequence": 69,
+            "position": [
+              -12.00516,
+              0.97253,
+              -15.69695
+            ]
+          },
+          {
+            "key": "B:70:.",
+            "residue": 165,
+            "sequence": 70,
+            "position": [
+              -9.94316,
+              5.92753,
+              -19.81395
+            ]
+          },
+          {
+            "key": "B:71:.",
+            "residue": 166,
+            "sequence": 71,
+            "position": [
+              -11.42116,
+              12.29853,
+              -20.16395
+            ]
+          },
+          {
+            "key": "B:72:.",
+            "residue": 167,
+            "sequence": 72,
+            "position": [
+              -9.17716,
+              12.68453,
+              -14.80395
+            ]
+          },
+          {
+            "key": "B:73:.",
+            "residue": 168,
+            "sequence": 73,
+            "position": [
+              -5.94916,
+              12.66953,
+              -11.59795
+            ]
+          },
+          {
+            "key": "B:74:.",
+            "residue": 169,
+            "sequence": 74,
+            "position": [
+              -5.61016,
+              14.02553,
+              -7.19395
+            ]
+          },
+          {
+            "key": "B:75:.",
+            "residue": 170,
+            "sequence": 75,
+            "position": [
+              -8.83416,
+              8.51953,
+              -6.06995
+            ]
+          },
+          {
+            "key": "B:76:.",
+            "residue": 171,
+            "sequence": 76,
+            "position": [
+              -14.61516,
+              7.12053,
+              -8.24495
+            ]
+          },
+          {
+            "key": "B:77:.",
+            "residue": 172,
+            "sequence": 77,
+            "position": [
+              -19.78416,
+              5.83353,
+              -6.83895
+            ]
+          },
+          {
+            "key": "B:78:.",
+            "residue": 173,
+            "sequence": 78,
+            "position": [
+              -24.87416,
+              8.14253,
+              -9.97495
+            ]
+          },
+          {
+            "key": "B:79:.",
+            "residue": 174,
+            "sequence": 79,
+            "position": [
+              -25.99316,
+              10.68953,
+              -15.41295
+            ]
+          },
+          {
+            "key": "B:80:.",
+            "residue": 175,
+            "sequence": 80,
+            "position": [
+              -23.92016,
+              10.63953,
+              -21.57895
+            ]
+          },
+          {
+            "key": "B:81:.",
+            "residue": 176,
+            "sequence": 81,
+            "position": [
+              -20.02616,
+              6.75053,
+              -24.64895
+            ]
+          },
+          {
+            "key": "B:82:.",
+            "residue": 177,
+            "sequence": 82,
+            "position": [
+              -18.23816,
+              1.18953,
+              -24.43395
+            ]
+          },
+          {
+            "key": "B:83:.",
+            "residue": 178,
+            "sequence": 83,
+            "position": [
+              -16.63316,
+              -1.63247,
+              -29.29395
+            ]
+          },
+          {
+            "key": "B:84:.",
+            "residue": 179,
+            "sequence": 84,
+            "position": [
+              -15.63616,
+              1.48953,
+              -33.24195
+            ]
+          },
+          {
+            "key": "B:85:.",
+            "residue": 180,
+            "sequence": 85,
+            "position": [
+              -15.83316,
+              3.02653,
+              -26.82695
+            ]
+          },
+          {
+            "key": "B:86:.",
+            "residue": 181,
+            "sequence": 86,
+            "position": [
+              -10.29016,
+              3.33353,
+              -23.36395
+            ]
+          },
+          {
+            "key": "B:87:.",
+            "residue": 182,
+            "sequence": 87,
+            "position": [
+              -5.30316,
+              1.61853,
+              -20.42295
+            ]
+          },
+          {
+            "key": "B:88:.",
+            "residue": 183,
+            "sequence": 88,
+            "position": [
+              -0.68016,
+              3.74353,
+              -17.00795
+            ]
+          },
+          {
+            "key": "B:89:.",
+            "residue": 184,
+            "sequence": 89,
+            "position": [
+              2.36984,
+              0.45053,
+              -12.58695
+            ]
+          },
+          {
+            "key": "B:90:.",
+            "residue": 185,
+            "sequence": 90,
+            "position": [
+              0.78984,
+              -4.46147,
+              -14.34195
+            ]
+          },
+          {
+            "key": "B:91:.",
+            "residue": 186,
+            "sequence": 91,
+            "position": [
+              -2.79416,
+              -4.88647,
+              -19.51295
+            ]
+          },
+          {
+            "key": "B:92:.",
+            "residue": 187,
+            "sequence": 92,
+            "position": [
+              2.00484,
+              -1.42247,
+              -23.65795
+            ]
+          },
+          {
+            "key": "B:93:.",
+            "residue": 188,
+            "sequence": 93,
+            "position": [
+              1.26684,
+              4.43653,
+              -22.57095
+            ]
+          },
+          {
+            "key": "B:94:.",
+            "residue": 189,
+            "sequence": 94,
+            "position": [
+              5.20884,
+              3.32653,
+              -25.69795
+            ]
+          },
+          {
+            "key": "B:95:.",
+            "residue": 190,
+            "sequence": 95,
+            "position": [
+              7.32584,
+              3.49553,
+              -31.36195
+            ]
+          },
+          {
+            "key": "B:96:.",
+            "residue": 191,
+            "sequence": 96,
+            "position": [
+              7.60184,
+              7.50653,
+              -36.37995
+            ]
+          },
+          {
+            "key": "B:97:.",
+            "residue": 192,
+            "sequence": 97,
+            "position": [
+              5.11584,
+              11.63353,
+              -40.27195
+            ]
+          },
+          {
+            "key": "B:98:.",
+            "residue": 193,
+            "sequence": 98,
+            "position": [
+              2.27784,
+              17.05653,
+              -40.33795
+            ]
+          },
+          {
+            "key": "B:99:.",
+            "residue": 194,
+            "sequence": 99,
+            "position": [
+              1.63884,
+              22.80053,
+              -37.39295
+            ]
+          },
+          {
+            "key": "B:100:.",
+            "residue": 195,
+            "sequence": 100,
+            "position": [
+              2.26184,
+              25.22253,
+              -32.13995
+            ]
+          },
+          {
+            "key": "B:101:.",
+            "residue": 196,
+            "sequence": 101,
+            "position": [
+              4.93684,
+              27.57953,
+              -27.04795
+            ]
+          },
+          {
+            "key": "B:102:.",
+            "residue": 197,
+            "sequence": 102,
+            "position": [
+              9.93384,
+              29.71053,
+              -24.26195
+            ]
+          },
+          {
+            "key": "B:103:.",
+            "residue": 198,
+            "sequence": 103,
+            "position": [
+              13.98084,
+              32.33953,
+              -21.54395
+            ]
+          },
+          {
+            "key": "B:104:.",
+            "residue": 199,
+            "sequence": 104,
+            "position": [
+              14.66484,
+              34.53753,
+              -16.53895
+            ]
+          },
+          {
+            "key": "B:105:.",
+            "residue": 200,
+            "sequence": 105,
+            "position": [
+              12.31084,
+              29.45253,
+              -18.04095
+            ]
+          },
+          {
+            "key": "B:106:.",
+            "residue": 201,
+            "sequence": 106,
+            "position": [
+              10.36784,
+              24.38353,
+              -21.17395
+            ]
+          },
+          {
+            "key": "B:107:.",
+            "residue": 202,
+            "sequence": 107,
+            "position": [
+              11.39984,
+              18.62153,
+              -21.76295
+            ]
+          },
+          {
+            "key": "B:108:.",
+            "residue": 203,
+            "sequence": 108,
+            "position": [
+              14.31584,
+              13.18953,
+              -19.74195
+            ]
+          },
+          {
+            "key": "B:109:.",
+            "residue": 204,
+            "sequence": 109,
+            "position": [
+              17.63184,
+              10.69553,
+              -15.34795
+            ]
+          },
+          {
+            "key": "B:110:.",
+            "residue": 205,
+            "sequence": 110,
+            "position": [
+              19.64484,
+              10.47653,
+              -9.88095
+            ]
+          },
+          {
+            "key": "B:111:.",
+            "residue": 206,
+            "sequence": 111,
+            "position": [
+              17.17584,
+              13.12153,
+              -4.85395
+            ]
+          },
+          {
+            "key": "B:112:.",
+            "residue": 207,
+            "sequence": 112,
+            "position": [
+              14.45884,
+              14.56653,
+              0.10405
+            ]
+          },
+          {
+            "key": "B:113:.",
+            "residue": 208,
+            "sequence": 113,
+            "position": [
+              9.19184,
+              16.64353,
+              1.33405
+            ]
+          },
+          {
+            "key": "B:114:.",
+            "residue": 209,
+            "sequence": 114,
+            "position": [
+              3.05384,
+              14.75453,
+              0.33705
+            ]
+          },
+          {
+            "key": "B:115:.",
+            "residue": 210,
+            "sequence": 115,
+            "position": [
+              -0.83816,
+              12.15753,
+              3.52905
+            ]
+          },
+          {
+            "key": "B:116:.",
+            "residue": 211,
+            "sequence": 116,
+            "position": [
+              -2.38616,
+              11.55253,
+              -2.38895
+            ]
+          },
+          {
+            "key": "B:117:.",
+            "residue": 212,
+            "sequence": 117,
+            "position": [
+              -3.96016,
+              6.58853,
+              -5.33895
+            ]
+          },
+          {
+            "key": "B:118:.",
+            "residue": 213,
+            "sequence": 118,
+            "position": [
+              -2.58716,
+              1.05753,
+              -8.05095
+            ]
+          },
+          {
+            "key": "B:119:.",
+            "residue": 214,
+            "sequence": 119,
+            "position": [
+              -1.49716,
+              -4.53747,
+              -7.07595
+            ]
+          },
+          {
+            "key": "B:120:.",
+            "residue": 215,
+            "sequence": 120,
+            "position": [
+              -0.29316,
+              -9.19347,
+              -3.16995
+            ]
+          },
+          {
+            "key": "B:121:.",
+            "residue": 216,
+            "sequence": 121,
+            "position": [
+              1.28184,
+              -10.86347,
+              2.34405
+            ]
+          },
+          {
+            "key": "B:122:.",
+            "residue": 217,
+            "sequence": 122,
+            "position": [
+              1.56984,
+              -11.03947,
+              8.24805
+            ]
+          },
+          {
+            "key": "B:123:.",
+            "residue": 218,
+            "sequence": 123,
+            "position": [
+              1.69684,
+              -9.83847,
+              14.39805
+            ]
+          },
+          {
+            "key": "B:124:.",
+            "residue": 219,
+            "sequence": 124,
+            "position": [
+              -2.93416,
+              -9.72747,
+              18.49005
+            ]
+          },
+          {
+            "key": "B:125:.",
+            "residue": 220,
+            "sequence": 125,
+            "position": [
+              -8.51216,
+              -6.70547,
+              18.88005
+            ]
+          },
+          {
+            "key": "B:126:.",
+            "residue": 221,
+            "sequence": 126,
+            "position": [
+              -13.94616,
+              -7.12947,
+              16.94905
+            ]
+          },
+          {
+            "key": "B:127:.",
+            "residue": 222,
+            "sequence": 127,
+            "position": [
+              -17.97416,
+              -10.42047,
+              13.70605
+            ]
+          },
+          {
+            "key": "B:128:.",
+            "residue": 223,
+            "sequence": 128,
+            "position": [
+              -19.10116,
+              -15.80547,
+              10.57005
+            ]
+          },
+          {
+            "key": "B:129:.",
+            "residue": 224,
+            "sequence": 129,
+            "position": [
+              -18.45116,
+              -21.64747,
+              10.39805
+            ]
+          },
+          {
+            "key": "B:130:.",
+            "residue": 225,
+            "sequence": 130,
+            "position": [
+              -16.78516,
+              -26.48947,
+              12.77805
+            ]
+          },
+          {
+            "key": "B:131:.",
+            "residue": 226,
+            "sequence": 131,
+            "position": [
+              -14.43816,
+              -31.98247,
+              12.29605
+            ]
+          },
+          {
+            "key": "B:132:.",
+            "residue": 227,
+            "sequence": 132,
+            "position": [
+              -9.71216,
+              -33.86447,
+              16.03905
+            ]
+          },
+          {
+            "key": "B:133:.",
+            "residue": 228,
+            "sequence": 133,
+            "position": [
+              -10.19616,
+              -31.48547,
+              21.82005
+            ]
+          },
+          {
+            "key": "B:134:.",
+            "residue": 229,
+            "sequence": 134,
+            "position": [
+              -9.59016,
+              -30.30847,
+              28.03805
+            ]
+          },
+          {
+            "key": "B:135:.",
+            "residue": 230,
+            "sequence": 135,
+            "position": [
+              -13.74416,
+              -29.68547,
+              32.10005
+            ]
+          },
+          {
+            "key": "B:136:.",
+            "residue": 231,
+            "sequence": 136,
+            "position": [
+              -19.45716,
+              -29.86747,
+              34.13905
+            ]
+          },
+          {
+            "key": "B:137:.",
+            "residue": 232,
+            "sequence": 137,
+            "position": [
+              -24.79116,
+              -32.12447,
+              33.44705
+            ]
+          },
+          {
+            "key": "B:138:.",
+            "residue": 233,
+            "sequence": 138,
+            "position": [
+              -28.30216,
+              -37.47447,
+              33.68605
+            ]
+          },
+          {
+            "key": "B:139:.",
+            "residue": 234,
+            "sequence": 139,
+            "position": [
+              -28.51316,
+              -42.38447,
+              31.11205
+            ]
+          },
+          {
+            "key": "B:140:.",
+            "residue": 235,
+            "sequence": 140,
+            "position": [
+              -25.14116,
+              -47.47147,
+              28.86905
+            ]
+          },
+          {
+            "key": "B:141:.",
+            "residue": 236,
+            "sequence": 141,
+            "position": [
+              -21.95816,
+              -50.70347,
+              33.51105
+            ]
+          },
+          {
+            "key": "B:142:.",
+            "residue": 237,
+            "sequence": 142,
+            "position": [
+              -16.68016,
+              -48.03347,
+              31.47305
+            ]
+          },
+          {
+            "key": "B:143:.",
+            "residue": 238,
+            "sequence": 143,
+            "position": [
+              -12.84116,
+              -47.06047,
+              26.27505
+            ]
+          },
+          {
+            "key": "B:144:.",
+            "residue": 240,
+            "sequence": 144,
+            "position": [
+              -16.20416,
+              -44.93147,
+              21.52205
+            ]
+          },
+          {
+            "key": "B:145:.",
+            "residue": 241,
+            "sequence": 145,
+            "position": [
+              -21.50716,
+              -43.04147,
+              20.69205
+            ]
+          },
+          {
+            "key": "B:146:.",
+            "residue": 242,
+            "sequence": 146,
+            "position": [
+              -25.11316,
+              -38.24447,
+              20.02605
+            ]
+          },
+          {
+            "key": "B:147:.",
+            "residue": 243,
+            "sequence": 147,
+            "position": [
+              -26.74216,
+              -33.00047,
+              21.38705
+            ]
+          },
+          {
+            "key": "B:148:.",
+            "residue": 244,
+            "sequence": 148,
+            "position": [
+              -25.61916,
+              -27.66347,
+              23.60005
+            ]
+          },
+          {
+            "key": "B:149:.",
+            "residue": 245,
+            "sequence": 149,
+            "position": [
+              -22.24416,
+              -23.31047,
+              24.93005
+            ]
+          },
+          {
+            "key": "B:150:.",
+            "residue": 246,
+            "sequence": 150,
+            "position": [
+              -17.75316,
+              -19.78947,
+              24.66705
+            ]
+          },
+          {
+            "key": "B:151:.",
+            "residue": 247,
+            "sequence": 151,
+            "position": [
+              -11.96216,
+              -20.81847,
+              22.89705
+            ]
+          },
+          {
+            "key": "B:152:.",
+            "residue": 248,
+            "sequence": 152,
+            "position": [
+              -7.76516,
+              -19.86347,
+              17.67305
+            ]
+          },
+          {
+            "key": "B:153:.",
+            "residue": 249,
+            "sequence": 153,
+            "position": [
+              -2.62916,
+              -21.82847,
+              14.49905
+            ]
+          },
+          {
+            "key": "B:154:.",
+            "residue": 250,
+            "sequence": 154,
+            "position": [
+              -6.34716,
+              -23.11347,
+              9.19305
+            ]
+          },
+          {
+            "key": "B:155:.",
+            "residue": 251,
+            "sequence": 155,
+            "position": [
+              -9.02616,
+              -18.90947,
+              5.53905
+            ]
+          },
+          {
+            "key": "B:156:.",
+            "residue": 252,
+            "sequence": 156,
+            "position": [
+              -12.02216,
+              -14.17547,
+              3.58305
+            ]
+          },
+          {
+            "key": "B:157:.",
+            "residue": 253,
+            "sequence": 157,
+            "position": [
+              -12.21416,
+              -8.63147,
+              4.40905
+            ]
+          },
+          {
+            "key": "B:158:.",
+            "residue": 254,
+            "sequence": 158,
+            "position": [
+              -10.08816,
+              -4.51347,
+              7.13705
+            ]
+          },
+          {
+            "key": "B:159:.",
+            "residue": 255,
+            "sequence": 159,
+            "position": [
+              -6.90816,
+              -0.91147,
+              7.71705
+            ]
+          },
+          {
+            "key": "B:160:.",
+            "residue": 256,
+            "sequence": 160,
+            "position": [
+              -4.25716,
+              2.71153,
+              9.22105
+            ]
+          },
+          {
+            "key": "B:161:.",
+            "residue": 257,
+            "sequence": 161,
+            "position": [
+              0.74084,
+              3.78353,
+              10.37705
+            ]
+          },
+          {
+            "key": "B:162:.",
+            "residue": 258,
+            "sequence": 162,
+            "position": [
+              5.49984,
+              1.35153,
+              8.55805
+            ]
+          },
+          {
+            "key": "B:163:.",
+            "residue": 259,
+            "sequence": 163,
+            "position": [
+              9.20584,
+              1.15153,
+              3.42805
+            ]
+          },
+          {
+            "key": "B:164:.",
+            "residue": 260,
+            "sequence": 164,
+            "position": [
+              11.10484,
+              5.23253,
+              1.27005
+            ]
+          },
+          {
+            "key": "B:165:.",
+            "residue": 261,
+            "sequence": 165,
+            "position": [
+              17.13684,
+              5.97153,
+              -0.62795
+            ]
+          },
+          {
+            "key": "B:166:.",
+            "residue": 262,
+            "sequence": 166,
+            "position": [
+              18.51584,
+              -0.80847,
+              0.49805
+            ]
+          },
+          {
+            "key": "B:167:.",
+            "residue": 263,
+            "sequence": 167,
+            "position": [
+              19.27384,
+              -5.24947,
+              4.88305
+            ]
+          },
+          {
+            "key": "B:168:.",
+            "residue": 264,
+            "sequence": 168,
+            "position": [
+              17.29984,
+              -9.62947,
+              8.04205
+            ]
+          },
+          {
+            "key": "B:169:.",
+            "residue": 265,
+            "sequence": 169,
+            "position": [
+              17.82484,
+              -9.24747,
+              13.76205
+            ]
+          },
+          {
+            "key": "B:170:.",
+            "residue": 266,
+            "sequence": 170,
+            "position": [
+              16.51184,
+              -7.76647,
+              19.73705
+            ]
+          },
+          {
+            "key": "B:171:.",
+            "residue": 267,
+            "sequence": 171,
+            "position": [
+              13.23884,
+              -4.55947,
+              23.31505
+            ]
+          },
+          {
+            "key": "B:172:.",
+            "residue": 268,
+            "sequence": 172,
+            "position": [
+              8.78384,
+              0.05753,
+              23.44905
+            ]
+          },
+          {
+            "key": "B:173:.",
+            "residue": 269,
+            "sequence": 173,
+            "position": [
+              5.99584,
+              5.81253,
+              21.47905
+            ]
+          },
+          {
+            "key": "B:174:.",
+            "residue": 270,
+            "sequence": 174,
+            "position": [
+              3.19684,
+              5.93453,
+              17.72305
+            ]
+          },
+          {
+            "key": "B:175:.",
+            "residue": 271,
+            "sequence": 175,
+            "position": [
+              0.15184,
+              5.46853,
+              13.81605
+            ]
+          },
+          {
+            "key": "B:176:.",
+            "residue": 272,
+            "sequence": 176,
+            "position": [
+              -4.06816,
+              1.97353,
+              15.07305
+            ]
+          },
+          {
+            "key": "B:177:.",
+            "residue": 273,
+            "sequence": 177,
+            "position": [
+              -6.34116,
+              -2.74947,
+              17.83805
+            ]
+          },
+          {
+            "key": "B:178:.",
+            "residue": 274,
+            "sequence": 178,
+            "position": [
+              -10.47216,
+              -1.90147,
+              22.10605
+            ]
+          },
+          {
+            "key": "B:179:.",
+            "residue": 275,
+            "sequence": 179,
+            "position": [
+              -11.70216,
+              -1.77947,
+              28.17005
+            ]
+          },
+          {
+            "key": "B:180:.",
+            "residue": 276,
+            "sequence": 180,
+            "position": [
+              -11.05616,
+              1.18353,
+              32.94805
+            ]
+          },
+          {
+            "key": "B:181:.",
+            "residue": 277,
+            "sequence": 181,
+            "position": [
+              -10.40516,
+              6.38853,
+              33.52605
+            ]
+          },
+          {
+            "key": "B:182:.",
+            "residue": 278,
+            "sequence": 182,
+            "position": [
+              -12.39116,
+              11.86053,
+              33.85805
+            ]
+          },
+          {
+            "key": "B:183:.",
+            "residue": 279,
+            "sequence": 183,
+            "position": [
+              -10.90616,
+              16.12853,
+              29.72805
+            ]
+          },
+          {
+            "key": "B:184:.",
+            "residue": 280,
+            "sequence": 184,
+            "position": [
+              -13.57816,
+              19.78953,
+              26.33405
+            ]
+          },
+          {
+            "key": "B:185:.",
+            "residue": 281,
+            "sequence": 185,
+            "position": [
+              -15.26916,
+              20.11153,
+              20.98905
+            ]
+          },
+          {
+            "key": "B:186:.",
+            "residue": 282,
+            "sequence": 186,
+            "position": [
+              -19.41516,
+              19.56553,
+              17.61005
+            ]
+          },
+          {
+            "key": "B:187:.",
+            "residue": 283,
+            "sequence": 187,
+            "position": [
+              -23.56516,
+              16.91153,
+              15.02905
+            ]
+          },
+          {
+            "key": "B:188:.",
+            "residue": 284,
+            "sequence": 188,
+            "position": [
+              -28.95316,
+              14.65453,
+              15.24005
+            ]
+          },
+          {
+            "key": "B:189:.",
+            "residue": 285,
+            "sequence": 189,
+            "position": [
+              -30.90916,
+              14.84853,
+              19.23205
+            ]
+          },
+          {
+            "key": "B:190:.",
+            "residue": 286,
+            "sequence": 190,
+            "position": [
+              -34.74316,
+              14.24553,
+              23.38905
+            ]
+          },
+          {
+            "key": "B:191:.",
+            "residue": 287,
+            "sequence": 191,
+            "position": [
+              -34.77516,
+              19.40953,
+              23.54905
+            ]
+          },
+          {
+            "key": "B:192:.",
+            "residue": 288,
+            "sequence": 192,
+            "position": [
+              -33.76916,
+              25.28453,
+              23.24205
+            ]
+          },
+          {
+            "key": "B:193:.",
+            "residue": 289,
+            "sequence": 193,
+            "position": [
+              -27.43016,
+              26.22653,
+              26.42405
+            ]
+          },
+          {
+            "key": "B:194:.",
+            "residue": 290,
+            "sequence": 194,
+            "position": [
+              -24.00616,
+              24.19053,
+              29.61305
+            ]
+          },
+          {
+            "key": "B:195:.",
+            "residue": 291,
+            "sequence": 195,
+            "position": [
+              -21.65616,
+              21.60153,
+              32.63205
+            ]
+          },
+          {
+            "key": "B:196:.",
+            "residue": 292,
+            "sequence": 196,
+            "position": [
+              -25.58816,
+              16.17753,
+              35.17505
+            ]
+          },
+          {
+            "key": "B:197:.",
+            "residue": 293,
+            "sequence": 197,
+            "position": [
+              -25.91816,
+              10.70353,
+              33.04405
+            ]
+          },
+          {
+            "key": "B:198:.",
+            "residue": 294,
+            "sequence": 198,
+            "position": [
+              -25.75216,
+              6.66853,
+              28.90005
+            ]
+          },
+          {
+            "key": "B:199:.",
+            "residue": 295,
+            "sequence": 199,
+            "position": [
+              -24.80916,
+              4.37953,
+              22.99405
+            ]
+          },
+          {
+            "key": "B:200:.",
+            "residue": 296,
+            "sequence": 200,
+            "position": [
+              -20.58216,
+              4.94253,
+              17.90805
+            ]
+          },
+          {
+            "key": "B:201:.",
+            "residue": 297,
+            "sequence": 201,
+            "position": [
+              -16.49016,
+              7.82853,
+              14.91605
+            ]
+          },
+          {
+            "key": "B:202:.",
+            "residue": 298,
+            "sequence": 202,
+            "position": [
+              -10.63216,
+              10.31553,
+              15.11005
+            ]
+          },
+          {
+            "key": "B:203:.",
+            "residue": 299,
+            "sequence": 203,
+            "position": [
+              -6.10216,
+              13.47953,
+              14.93405
+            ]
+          },
+          {
+            "key": "B:204:.",
+            "residue": 300,
+            "sequence": 204,
+            "position": [
+              -2.32016,
+              17.13353,
+              14.63405
+            ]
+          },
+          {
+            "key": "B:205:.",
+            "residue": 301,
+            "sequence": 205,
+            "position": [
+              2.24684,
+              20.80553,
+              15.43105
+            ]
+          },
+          {
+            "key": "B:206:.",
+            "residue": 302,
+            "sequence": 206,
+            "position": [
+              7.71584,
+              20.46653,
+              16.70505
+            ]
+          },
+          {
+            "key": "B:207:.",
+            "residue": 303,
+            "sequence": 207,
+            "position": [
+              9.72284,
+              17.00553,
+              15.13105
+            ]
+          },
+          {
+            "key": "B:208:.",
+            "residue": 304,
+            "sequence": 208,
+            "position": [
+              9.22584,
+              12.98753,
+              10.97205
+            ]
+          },
+          {
+            "key": "B:209:.",
+            "residue": 305,
+            "sequence": 209,
+            "position": [
+              12.37084,
+              9.91953,
+              5.70905
+            ]
+          },
+          {
+            "key": "B:210:.",
+            "residue": 306,
+            "sequence": 210,
+            "position": [
+              11.54984,
+              7.83853,
+              8.15205
+            ]
+          },
+          {
+            "key": "B:211:.",
+            "residue": 307,
+            "sequence": 211,
+            "position": [
+              13.13584,
+              7.97453,
+              13.91205
+            ]
+          },
+          {
+            "key": "B:212:.",
+            "residue": 308,
+            "sequence": 212,
+            "position": [
+              17.05184,
+              7.97453,
+              17.31405
+            ]
+          },
+          {
+            "key": "B:213:.",
+            "residue": 309,
+            "sequence": 213,
+            "position": [
+              21.93184,
+              6.45953,
+              20.33005
+            ]
+          },
+          {
+            "key": "B:214:.",
+            "residue": 310,
+            "sequence": 214,
+            "position": [
+              24.40984,
+              0.96553,
+              19.80305
+            ]
+          },
+          {
+            "key": "B:215:.",
+            "residue": 311,
+            "sequence": 215,
+            "position": [
+              28.49784,
+              -2.45247,
+              16.81005
+            ]
+          },
+          {
+            "key": "B:216:.",
+            "residue": 312,
+            "sequence": 216,
+            "position": [
+              29.34084,
+              -3.41847,
+              10.18705
+            ]
+          },
+          {
+            "key": "B:217:.",
+            "residue": 313,
+            "sequence": 217,
+            "position": [
+              27.28884,
+              0.21253,
+              5.37605
+            ]
+          },
+          {
+            "key": "B:218:.",
+            "residue": 314,
+            "sequence": 218,
+            "position": [
+              27.55384,
+              3.94353,
+              0.93605
+            ]
+          },
+          {
+            "key": "B:219:.",
+            "residue": 315,
+            "sequence": 219,
+            "position": [
+              27.21384,
+              8.29253,
+              -2.49495
+            ]
+          },
+          {
+            "key": "B:220:.",
+            "residue": 316,
+            "sequence": 220,
+            "position": [
+              31.74684,
+              10.30353,
+              -6.67895
+            ]
+          },
+          {
+            "key": "B:221:.",
+            "residue": 317,
+            "sequence": 221,
+            "position": [
+              35.52484,
+              8.15853,
+              -11.00995
+            ]
+          },
+          {
+            "key": "B:222:.",
+            "residue": 318,
+            "sequence": 222,
+            "position": [
+              37.68784,
+              3.13553,
+              -13.96595
+            ]
+          },
+          {
+            "key": "B:223:.",
+            "residue": 319,
+            "sequence": 223,
+            "position": [
+              34.89184,
+              -1.91447,
+              -17.90195
+            ]
+          },
+          {
+            "key": "B:224:.",
+            "residue": 320,
+            "sequence": 224,
+            "position": [
+              29.46584,
+              -4.80447,
+              -20.84695
+            ]
+          },
+          {
+            "key": "B:225:.",
+            "residue": 321,
+            "sequence": 225,
+            "position": [
+              22.88584,
+              -5.05447,
+              -21.87295
+            ]
+          },
+          {
+            "key": "B:226:.",
+            "residue": 322,
+            "sequence": 226,
+            "position": [
+              17.65584,
+              -1.53247,
+              -22.00695
+            ]
+          },
+          {
+            "key": "B:227:.",
+            "residue": 323,
+            "sequence": 227,
+            "position": [
+              17.73584,
+              4.45553,
+              -24.14095
+            ]
+          },
+          {
+            "key": "B:228:.",
+            "residue": 324,
+            "sequence": 228,
+            "position": [
+              22.11984,
+              6.84253,
+              -27.25995
+            ]
+          },
+          {
+            "key": "B:229:.",
+            "residue": 325,
+            "sequence": 229,
+            "position": [
+              26.97884,
+              10.50853,
+              -24.66395
+            ]
+          },
+          {
+            "key": "B:230:.",
+            "residue": 326,
+            "sequence": 230,
+            "position": [
+              26.28684,
+              14.27653,
+              -19.02495
+            ]
+          },
+          {
+            "key": "B:231:.",
+            "residue": 327,
+            "sequence": 231,
+            "position": [
+              24.00984,
+              10.74953,
+              -14.47495
+            ]
+          },
+          {
+            "key": "B:232:.",
+            "residue": 328,
+            "sequence": 232,
+            "position": [
+              21.05184,
+              5.78553,
+              -11.59295
+            ]
+          },
+          {
+            "key": "B:233:.",
+            "residue": 329,
+            "sequence": 233,
+            "position": [
+              19.29484,
+              -0.95547,
+              -10.07495
+            ]
+          },
+          {
+            "key": "B:234:.",
+            "residue": 330,
+            "sequence": 234,
+            "position": [
+              23.40784,
+              -5.95247,
+              -8.25595
+            ]
+          },
+          {
+            "key": "B:235:.",
+            "residue": 331,
+            "sequence": 235,
+            "position": [
+              29.31484,
+              -8.51847,
+              -8.30395
+            ]
+          },
+          {
+            "key": "B:236:.",
+            "residue": 403,
+            "sequence": 236,
+            "position": [
+              35.96884,
+              -8.47147,
+              -9.34195
+            ]
+          },
+          {
+            "key": "B:237:.",
+            "residue": 404,
+            "sequence": 237,
+            "position": [
+              38.95984,
+              -5.25847,
+              -7.67595
+            ]
+          },
+          {
+            "key": "B:238:.",
+            "residue": 405,
+            "sequence": 238,
+            "position": [
+              43.64384,
+              -2.14647,
+              -4.46895
+            ]
+          },
+          {
+            "key": "B:239:.",
+            "residue": 406,
+            "sequence": 239,
+            "position": [
+              45.33584,
+              -0.27347,
+              0.38305
+            ]
+          },
+          {
+            "key": "B:240:.",
+            "residue": 407,
+            "sequence": 240,
+            "position": [
+              43.80284,
+              -1.60947,
+              6.25105
+            ]
+          },
+          {
+            "key": "B:241:.",
+            "residue": 408,
+            "sequence": 241,
+            "position": [
+              41.80084,
+              0.70153,
+              10.54905
+            ]
+          },
+          {
+            "key": "B:242:.",
+            "residue": 409,
+            "sequence": 242,
+            "position": [
+              39.20184,
+              2.98753,
+              15.15105
+            ]
+          },
+          {
+            "key": "B:243:.",
+            "residue": 410,
+            "sequence": 243,
+            "position": [
+              35.66984,
+              6.45953,
+              18.63805
+            ]
+          },
+          {
+            "key": "B:244:.",
+            "residue": 411,
+            "sequence": 244,
+            "position": [
+              30.54384,
+              9.10053,
+              17.75905
+            ]
+          },
+          {
+            "key": "B:245:.",
+            "residue": 412,
+            "sequence": 245,
+            "position": [
+              26.83584,
+              11.90153,
+              14.03405
+            ]
+          },
+          {
+            "key": "B:246:.",
+            "residue": 413,
+            "sequence": 246,
+            "position": [
+              23.85884,
+              14.72253,
+              9.52405
+            ]
+          },
+          {
+            "key": "B:247:.",
+            "residue": 414,
+            "sequence": 247,
+            "position": [
+              19.67884,
+              15.30553,
+              5.57105
+            ]
+          }
+        ]
+      }
+    ],
+    "model": "1"
+  }
+}

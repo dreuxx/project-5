@@ -1,4 +1,5 @@
 import { readRnaCoordinates } from "./mmcif.js";
+import examples from "../data/examples.json" with { type: "json" };
 const cache = new Map();
 export function normalizePdbId(value) {
   const id = value.trim().toUpperCase();
@@ -8,10 +9,14 @@ export function normalizePdbId(value) {
 }
 export async function fetchRnaModel(id, signal) {
   id = normalizePdbId(id);
+  if (examples[id]) return examples[id];
   if (cache.has(id)) return cache.get(id);
   const [metadataResponse, coordinatesResponse] = await Promise.all([
     fetch(`https://data.rcsb.org/rest/v1/core/entry/${id}`, { signal }),
-    fetch(`https://models.rcsb.org/v1/${id}/atoms?label_atom_id=C4%27&encoding=cif`, { signal }),
+    fetch(
+      `https://models.rcsb.org/v1/${id}/atoms?label_atom_id=C4%27&encoding=cif`,
+      { signal },
+    ),
   ]);
   for (const response of [metadataResponse, coordinatesResponse]) {
     if (!response.ok)
@@ -22,7 +27,7 @@ export async function fetchRnaModel(id, signal) {
       );
   }
   const entry = await metadataResponse.json();
-  if (typeof entry?.struct?.title !== "string")
+  if (entry?.rcsb_id !== id || typeof entry?.struct?.title !== "string")
     throw new Error("The structure metadata could not be read.");
   const coordinates = readRnaCoordinates(await coordinatesResponse.text());
   const data = {

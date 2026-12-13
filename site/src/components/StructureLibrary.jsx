@@ -62,8 +62,8 @@ export default function StructureLibrary({
         <p className="eyebrow">04 / From the archive</p>
         <h2 id="library-title">More strands, more stories.</h2>
         <p>
-          A small collection of RNA structures. Their experimental records are
-          fetched live from RCSB Protein Data Bank.
+          Three examples from the Protein Data Bank are included. Refresh their
+          details or load another RNA by code.
         </p>
       </div>
       <form className="archive-toolbar" onSubmit={loadCode}>
@@ -112,12 +112,15 @@ export default function StructureLibrary({
           </button>
         </div>
       )}
-      {lookup.data && !lookup.loading && !lookup.error && (
-        <p className="archive-count" role="status">
-          {lookup.data.entry.id} is loaded.{" "}
-          <a href="#explorar">Open the 3D viewer ↑</a>
-        </p>
-      )}
+      {lookup.data &&
+        selectedStructure?.id === lookupId &&
+        !lookup.loading &&
+        !lookup.error && (
+          <p className="archive-count" role="status">
+            {lookup.data.entry.id} is loaded.{" "}
+            <a href="#explorar">Open the 3D viewer ↑</a>
+          </p>
+        )}
       <details className="error-demo">
         <summary>Connection check / Probar error</summary>
         <label>
@@ -138,15 +141,17 @@ export default function StructureLibrary({
           <p className="api-message" role="status">
             Loading structures from RCSB PDB…
           </p>
-        ) : error ? (
+        ) : null}
+        {error && (
           <div className="api-message api-error" role="alert">
-            <h3>We could not load the collection.</h3>
-            <p>{error}</p>
+            <h3>We could not refresh the records.</h3>
+            <p>{error} Showing included records instead.</p>
             <button type="button" onClick={retry}>
               Retry
             </button>
           </div>
-        ) : (
+        )}
+        {!loading && (
           <>
             <p className="archive-count" role="status">
               {filtered.length} of {collection.length} structures

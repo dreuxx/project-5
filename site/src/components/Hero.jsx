@@ -1,3 +1,5 @@
+import PaperFox from "./PaperFox";
+
 export default function Hero() {
   return (
     <section
@@ -36,6 +38,7 @@ export default function Hero() {
           fetchPriority="high"
           alt="Atomic model of yeast phenylalanine tRNA, folded into an L shape. Its anticodon appears in orange."
         />
+        <PaperFox />
         <div className="figure-label">
           <span className="label-line" aria-hidden="true"></span> One strand,
           many folds.
