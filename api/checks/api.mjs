@@ -134,6 +134,12 @@ test("observation lifecycle and error responses", async (t) => {
     highlighted: false,
   };
   await call("POST", "", 400, "{");
+  await call(
+    "POST",
+    "",
+    413,
+    JSON.stringify({ ...payload, note: "x".repeat(20000) }),
+  );
   await call("POST", "", 400, JSON.stringify({ ...payload, rotation: 200 }));
   await call("POST", "", 400, JSON.stringify({ ...payload, user_id: userB }));
   const created = await call("POST", "", 201, JSON.stringify(payload));

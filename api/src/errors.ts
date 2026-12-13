@@ -9,11 +9,12 @@ export class HttpError extends Error {
 }
 export const handleError: ErrorRequestHandler = (error, _req, res, next) => {
   if (res.headersSent) return next(error);
-  if (
-    error.type === "entity.parse.failed" ||
-    error.type === "entity.too.large"
-  ) {
-    res.status(400).json({ error: "Use valid JSON under 16 KB." });
+  if (error.type === "entity.too.large") {
+    res.status(413).json({ error: "Send a JSON body under 16 KB." });
+    return;
+  }
+  if (error.type === "entity.parse.failed") {
+    res.status(400).json({ error: "Use valid JSON." });
     return;
   }
   if (error instanceof URIError) {

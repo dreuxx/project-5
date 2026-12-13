@@ -59,7 +59,7 @@ Open http://localhost:5173 and check http://localhost:3001/health. Without confi
 | PATCH | `/api/observations/:id` | Change only my text |
 | DELETE | `/api/observations/:id` | Remove my note |
 
-See [request examples](api/requests.http). Invalid input is 400. Notebook reads and writes require authentication, including single-record reads. A note is 1–240 characters. Rotation is an integer between −180 and 180.
+See [request examples](api/requests.http). Invalid input is 400; a body over 16 KB is 413. Notebook reads and writes require authentication, including single-record reads. A note is 1–240 characters. Rotation is an integer between −180 and 180.
 
 ## Checks and deployment
 
