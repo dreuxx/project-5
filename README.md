@@ -65,7 +65,7 @@ See [request examples](api/requests.http). Invalid input is 400; a body over 16 
 
 In `api` run `npm run typecheck` and `npm test`. In `site` run `npm test` and `npm run build`. The HTTP suite uses local test doubles. Live identity, CORS and database checks still require two test users.
 
-Deploy each folder as a separate Vercel project with `npx vercel --prod` from that folder after setting its production variables. Redeploy the API after adding the live site's origin to its allow list. Set the Supabase Site URL to the site domain and check the final deployment in a private window. See the [local checks](docs/CHECKS.md).
+Deploy each folder as a separate Vercel project with `npx vercel --prod` from that folder after setting its production variables. Redeploy the API after adding the live site's origin to its allow list. Set the Supabase Site URL to the site domain and check the final deployment in a private window.
 
 ## Sources
 
