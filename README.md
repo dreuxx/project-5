@@ -12,7 +12,7 @@ Explore an RNA fold, pick a chain and save what you see. Every observation inclu
 
 ## What is private?
 
-The notebook is **private to read and write**. Visitors can use the viewer, reference archive and game. Sign in to create, view, search, update or remove your own entries. The primary application data is your notebook, served by Express. RCSB provides optional scientific reference data, not accounts or storage.
+The notebook is **private to read and write**. Visitors can use the viewer and the reference archive. Sign in to create, view, search, update or remove your own entries. The primary application data is your notebook, served by Express. RCSB provides optional scientific reference data, not accounts or storage.
 
 - `site/`: React, Vite and supabase-js. Email and password go to Supabase Auth. The app restores the session with `getSession()`, subscribes to `onAuthStateChange()` and clears the previous user's workspace on an account change.
 - `api/`: Express 5 and TypeScript. Each notebook request sends a bearer token. Middleware calls `auth.getUser(token)` before parsing the protected request body. No login or invalid token: 401. A missing or inaccessible note: 404.
@@ -46,7 +46,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:5173 and check http://localhost:3001/health. Without configuration the public examples and the game still run locally, but the notebook requires Supabase. If email confirmation is enabled, follow the confirmation link before signing in.
+Open http://localhost:5173 and check http://localhost:3001/health. Without configuration the public examples still run locally, but the notebook requires Supabase. If email confirmation is enabled, follow the confirmation link before signing in.
 
 ## API
 
@@ -67,14 +67,8 @@ In `api` run `npm run typecheck` and `npm test`. In `site` run `npm test` and `n
 
 Deploy each folder as a separate Vercel project with `npx vercel --prod` from that folder after setting its production variables. Redeploy the API after adding the live site's origin to its allow list. Set the Supabase Site URL to the site domain and check the final deployment in a private window. See the [local checks](docs/CHECKS.md).
 
-## Hidden story
-
-Select the small orange fox by the tRNA illustration. **Tomorrow, the Sea / Mañana, el mar** opens on demand and leaves your note draft in React. The adventure runs in Canvas without a login or network calls. Use A/D or the arrows to move, hold Space to glide, release to land, and press again for a second jump starting in the forest. In the storm, X or Shift dashes through ink. Pause with Escape or P. On phones, use two fingers. The map shows unlocked pages and collected boats. The optional assist setting prevents ink damage and holds leaves in place.
-
-The 30 pages include a three-part encounter with Smudge. The browser stores lantern checkpoints, boats, completed pages and preferences locally, separately from the authenticated notebook. Progress belongs to that browser and origin; it is shared by anyone playing there. A standalone copy has a separate save. To create one, run `node tools/export-game.mjs ../Manana-el-mar.html` from `site` with an unused output filename. See [the game guide](docs/JUEGO.md).
-
 ## Sources
 
-The three example folds use C4′ positions and metadata for [1EHZ](https://www.rcsb.org/structure/1EHZ), [1TRA](https://www.rcsb.org/structure/1TRA) and [1GRZ](https://www.rcsb.org/structure/1GRZ) from RCSB PDB. Coordinates are centered per chain for display. Search can load other RNA records from RCSB. The game is an original paper-cut illustration drawn in Canvas.
+The three example folds use C4′ positions and metadata for [1EHZ](https://www.rcsb.org/structure/1EHZ), [1TRA](https://www.rcsb.org/structure/1TRA) and [1GRZ](https://www.rcsb.org/structure/1GRZ) from RCSB PDB. Coordinates are centered per chain for display. Search can load other RNA records from RCSB.
 
 Implementation references: [Supabase Auth](https://supabase.com/docs/reference/javascript/auth-getuser), [RLS](https://supabase.com/docs/guides/database/postgres/row-level-security), [API keys](https://supabase.com/docs/guides/getting-started/api-keys), [Express on Vercel](https://vercel.com/docs/frameworks/backend/express).
