@@ -4,11 +4,11 @@ CSC 436 · Project 5 · Track A (Row Level Security)
 
 Explore an RNA fold, pick a chain and save what you see. Every observation includes the PDB code, chain, angle and highlight. Open **My structures** to group your notes and restore your latest view for each molecule.
 
-**Production site:** pending — replace with the short Vercel site URL.
+**Production site:** https://project-5-site.vercel.app
 
-**Production API:** pending — replace with the short Vercel API URL.
+**Production API:** https://project-5-api.vercel.app
 
-**Health:** append `/health` to the API URL. These two deployments have to be verified before claiming Gold.
+**Health:** https://project-5-api.vercel.app/health
 
 ## What is private?
 
