@@ -11,9 +11,9 @@ import Footer from "./components/Footer";
 
 export default function App() {
   const account = useSession();
-  return (
-    <Workspace key={account.session?.user.id ?? "visitor"} account={account} />
-  );
+  // No key here: signing in must keep the view the visitor prepared.
+  // The notebook resets itself per account (MyNotes has key={user.id}).
+  return <Workspace account={account} />;
 }
 
 function Workspace({ account }) {
